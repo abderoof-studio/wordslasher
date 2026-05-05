@@ -1,0 +1,67 @@
+[gd_scene load_steps=6 format=3 uid="uid://b183pvuokatau"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_lpuhp"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_chtt3"]
+load_path = "res://.godot/imported/Mango.png-cd5243c85cfa47f180f3766d8df209cb.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 155.38983
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lpuhp"]
+load_path = "res://.godot/imported/Mango.png-cd5243c85cfa47f180f3766d8df209cb.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v7c2w"]
+load_path = "res://.godot/imported/Mango.png-cd5243c85cfa47f180f3766d8df209cb.ctex"
+
+[node name="Banana" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 8.1
+script = ExtResource("1_lpuhp")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(6.9999948, 9.000012)
+scale = Vector2(1.03, 0.86)
+texture = SubResource("CompressedTexture2D_chtt3")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(8.50001, 6.5)
+scale = Vector2(0.8149999, 0.75500005)
+texture = SubResource("CompressedTexture2D_chtt3")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 8)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 17.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-23.5, 10.5)
+scale = Vector2(0.391667, 0.538462)
+texture = SubResource("CompressedTexture2D_lpuhp")
+region_enabled = true
+region_rect = Rect2(0, 0, 120.637, 195.922)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 17.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(47, 0)
+scale = Vector2(0.851852, 0.52809)
+texture = SubResource("CompressedTexture2D_v7c2w")
+region_enabled = true
+region_rect = Rect2(119.476, 0, 81.1983, 178.828)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -69.0
+offset_top = -56.0
+offset_right = 221.0
+offset_bottom = 110.0
+theme_override_font_sizes/normal_font_size = 69

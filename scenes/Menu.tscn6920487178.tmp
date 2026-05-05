@@ -1,0 +1,847 @@
+[gd_scene load_steps=18 format=3 uid="uid://bpk2h4047hlbp"]
+
+[ext_resource type="Script" uid="uid://ddwsktp6ql8a4" path="res://scenes/Control.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b156nxn5ar522" path="res://assets/bg (3).png" id="1_aaywf"]
+[ext_resource type="Script" uid="uid://bnd0jrmxn3aiw" path="res://scenes/progress_bar.gd" id="2_1abgu"]
+[ext_resource type="Theme" uid="uid://prgwgijc2fe5" path="res://scripts/ButtonTheme.tres" id="2_aaywf"]
+[ext_resource type="Script" uid="uid://vq8xfiotwghp" path="res://scenes/levels.gd" id="3_b6cxs"]
+[ext_resource type="Script" uid="uid://but14qfkptown" path="res://scripts/menu_controller.gd" id="4_jmdev"]
+[ext_resource type="Script" uid="uid://bp6uxr7rlsbcy" path="res://scenes/popup.gd" id="5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1abgu"]
+bg_color = Color(0.941176, 0.862745, 0.737255, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.239216, 0.137255, 0.0431373, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yt8fu"]
+bg_color = Color(0.819608, 0.419608, 0.2, 0.564706)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1abgu"]
+load_path = "res://.godot/imported/hud_char.png-39fa38fd86d349d522dde5c649821a78.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_b6cxs"]
+load_path = "res://.godot/imported/logo_no_bg.png-f715f7e5ee0abb9a868d091d31edbbae.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_thu7x"]
+bg_color = Color(0, 0, 0, 1)
+skew = Vector2(1, 0)
+border_width_left = 14
+border_width_top = 14
+border_color = Color(0.833647, 0, 0.35794, 1)
+border_blend = true
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_760fv"]
+bg_color = Color(0, 0.674918, 0.772275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rehui"]
+bg_color = Color(0, 0, 0.423529, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yvxia"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aaywf"]
+bg_color = Color(0.937255, 0.866667, 0.737255, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.243137, 0.137255, 0.0509804, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b6cxs"]
+bg_color = Color(0.937255, 0.866667, 0.737255, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.243137, 0.137255, 0.0470588, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="Menu" type="Node2D"]
+
+[node name="Background2" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1.1714, -1.33485)
+scale = Vector2(1.0046, 1.00772)
+texture = ExtResource("1_aaywf")
+centered = false
+
+[node name="ProgressBar" type="ProgressBar" parent="Background2"]
+offset_left = 1362.66
+offset_top = 41.3987
+offset_right = 1767.66
+offset_bottom = 132.399
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/background = SubResource("StyleBoxFlat_1abgu")
+theme_override_styles/fill = SubResource("StyleBoxFlat_yt8fu")
+script = ExtResource("2_1abgu")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background2/ProgressBar"]
+position = Vector2(465.756, 42.6363)
+scale = Vector2(0.194073, 0.247452)
+texture = SubResource("CompressedTexture2D_1abgu")
+
+[node name="gingerLevel" type="Label" parent="Background2/ProgressBar"]
+layout_mode = 0
+offset_left = 455.0
+offset_top = 89.0
+offset_right = 475.0
+offset_bottom = 131.0
+theme_override_font_sizes/font_size = 30
+text = "1"
+
+[node name="Sprite2D" type="Sprite2D" parent="Background2"]
+visible = false
+position = Vector2(262.989, 913.744)
+scale = Vector2(0.569508, 0.556442)
+texture = SubResource("CompressedTexture2D_b6cxs")
+
+[node name="Label" type="Label" parent="Background2"]
+visible = false
+anchors_preset = -1
+anchor_left = 0.00160265
+anchor_top = -0.114239
+anchor_right = 0.0103526
+anchor_bottom = -0.114239
+offset_left = 360.07
+offset_top = 310.107
+offset_right = 1240.07
+offset_bottom = 553.107
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 137
+theme_override_styles/normal = SubResource("StyleBoxFlat_thu7x")
+text = "Word:Slasher"
+metadata/_edit_use_anchors_ = true
+
+[node name="Start_Train" type="Control" parent="Background2"]
+visible = false
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -961.166
+offset_top = -538.675
+offset_right = -961.166
+offset_bottom = -538.675
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_aaywf")
+script = ExtResource("1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background2/Start_Train"]
+layout_mode = 0
+offset_left = 532.0
+offset_top = 430.0
+offset_right = 1353.0
+offset_bottom = 641.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Background2/Start_Train/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="Start" type="Button" parent="Background2/Start_Train/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Start"
+
+[node name="Stats" type="Button" parent="Background2/Start_Train/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Stats"
+
+[node name="Back" type="Button" parent="Background2/Start_Train/VBoxContainer"]
+layout_mode = 2
+text = "Back"
+
+[node name="Control" type="Control" parent="Background2"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_aaywf")
+script = ExtResource("1")
+
+[node name="Start" type="Button" parent="Background2/Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -142.673
+offset_top = -377.414
+offset_right = 89.3272
+offset_bottom = -166.414
+grow_horizontal = 2
+grow_vertical = 2
+text = "Start"
+
+[node name="Stats" type="Button" parent="Background2/Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 143.502
+offset_top = -387.43
+offset_right = 381.503
+offset_bottom = -176.43
+grow_horizontal = 2
+grow_vertical = 2
+text = "Stats"
+
+[node name="Personalize" type="Button" parent="Background2/Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -201.709
+offset_top = -157.075
+offset_right = 342.291
+offset_bottom = 53.925
+grow_horizontal = 2
+grow_vertical = 2
+text = "Personalize"
+
+[node name="Settings" type="Button" parent="Background2/Control"]
+layout_mode = 0
+offset_left = -375.815
+offset_top = 83.2958
+offset_right = 10.1849
+offset_bottom = 294.296
+text = "Settings"
+
+[node name="Credits" type="Button" parent="Background2/Control"]
+layout_mode = 0
+offset_left = 44.4414
+offset_top = 80.2912
+offset_right = 383.442
+offset_bottom = 291.291
+text = "Credits"
+
+[node name="Exit" type="Button" parent="Background2/Control"]
+layout_mode = 0
+offset_left = -183.698
+offset_top = 313.651
+offset_right = 57.3032
+offset_bottom = 524.651
+text = "Exit"
+
+[node name="Personalize" type="Control" parent="Background2"]
+visible = false
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_aaywf")
+
+[node name="Background1" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -341.434
+offset_top = -206.384
+offset_right = 289.566
+offset_bottom = -71.3835
+text = "Background1"
+
+[node name="Background2" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = 328.698
+offset_top = -200.822
+offset_right = 659.698
+offset_bottom = -65.8223
+text = "Bg2"
+
+[node name="Background3" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -708.477
+offset_top = -197.115
+offset_right = -382.477
+offset_bottom = -62.1147
+text = "Bg3"
+
+[node name="Background4" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = 81.222
+offset_top = -369.514
+offset_right = 442.222
+offset_bottom = -234.514
+text = "Bg5
+"
+
+[node name="Background5" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -373.411
+offset_top = -367.66
+offset_right = 38.5887
+offset_bottom = -232.66
+text = "Bg4"
+
+[node name="colors1" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -131.496
+offset_top = 34.6044
+offset_right = 109.504
+offset_bottom = 145.605
+theme_override_styles/hover = SubResource("StyleBoxFlat_760fv")
+text = "Default"
+
+[node name="colors2" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = 302.282
+offset_top = 16.0669
+offset_right = 543.282
+offset_bottom = 112.067
+theme_override_styles/hover = SubResource("StyleBoxFlat_rehui")
+text = "Blue"
+
+[node name="colors3" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -555.543
+offset_top = 6.79816
+offset_right = -275.543
+offset_bottom = 141.798
+theme_override_styles/hover = SubResource("StyleBoxFlat_yvxia")
+text = "White"
+
+[node name="Back" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -182.938
+offset_top = 436.869
+offset_right = 51.062
+offset_bottom = 571.869
+text = "Back"
+
+[node name="slash1" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -105.08
+offset_top = 195.881
+offset_right = 135.92
+offset_bottom = 306.881
+text = "Slash"
+
+[node name="slash2" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = 296.721
+offset_top = 255.201
+offset_right = 550.721
+offset_bottom = 355.201
+text = "Disappear"
+
+[node name="slash3" type="Button" parent="Background2/Personalize"]
+layout_mode = 0
+offset_left = -559.714
+offset_top = 216.272
+offset_right = -252.714
+offset_bottom = 351.272
+text = "Shrink
+"
+
+[node name="Levels" type="Control" parent="Background2"]
+visible = false
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_aaywf")
+script = ExtResource("3_b6cxs")
+
+[node name="SearchBar" type="LineEdit" parent="Background2/Levels"]
+layout_mode = 0
+offset_left = -200.663
+offset_top = -429.518
+offset_right = 354.337
+offset_bottom = -314.518
+theme_override_colors/font_placeholder_color = Color(0.823529, 0.415686, 0.2, 1)
+theme_override_colors/font_color = Color(0.811765, 0.403922, 0.188235, 1)
+theme_override_font_sizes/font_size = 69
+theme_override_styles/focus = SubResource("StyleBoxFlat_aaywf")
+theme_override_styles/normal = SubResource("StyleBoxFlat_b6cxs")
+placeholder_text = "SEARCH..."
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Background2/Levels"]
+layout_mode = 0
+offset_left = -633.0
+offset_top = -314.0
+offset_right = 655.0
+offset_bottom = 381.0
+
+[node name="Button List" type="VBoxContainer" parent="Background2/Levels/ScrollContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="test1" type="Button" parent="Background2/Levels/ScrollContainer/Button List"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Alphabet"
+
+[node name="test2" type="Button" parent="Background2/Levels/ScrollContainer/Button List"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Animals"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Background2/Levels/ScrollContainer/Button List"]
+layout_mode = 2
+theme_override_constants/separation = 69
+
+[node name="test1" type="Button" parent="Background2/Levels/ScrollContainer/Button List/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Alphabet"
+
+[node name="test2" type="Button" parent="Background2/Levels/ScrollContainer/Button List/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Animals"
+
+[node name="Back" type="Button" parent="Background2/Levels"]
+layout_mode = 0
+offset_left = -176.773
+offset_top = 317.715
+offset_right = 51.2269
+offset_bottom = 528.715
+text = "Back"
+
+[node name="LanguageSelector" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+grow_vertical = 0
+theme = ExtResource("2_aaywf")
+script = ExtResource("5")
+
+[node name="Selector" type="Button" parent="LanguageSelector"]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 31.0
+offset_right = 369.0
+offset_bottom = 99.0
+theme_override_font_sizes/font_size = 49
+text = "Language: Eng"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LanguageSelector"]
+visible = false
+layout_mode = 0
+offset_left = 66.0
+offset_top = 112.0
+offset_right = 321.0
+offset_bottom = 453.0
+
+[node name="English" type="Button" parent="LanguageSelector/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "English"
+
+[node name="Arabic" type="Button" parent="LanguageSelector/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Arabic"
+
+[node name="Trans" type="Button" parent="LanguageSelector/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Transliteration"
+
+[node name="Japanese" type="Button" parent="LanguageSelector/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "Japanese"
+
+[node name="Hiragana" type="Button" parent="LanguageSelector/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Hiragana"
+
+[node name="Spanish" type="Button" parent="LanguageSelector/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Spanish"
+
+[node name="OptionContainer" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(500, 500)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 304.0
+offset_top = 111.0
+offset_right = 823.0
+offset_bottom = 658.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_jmdev")
+
+[node name="TabContainer" type="TabContainer" parent="OptionContainer"]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+tab_alignment = 1
+current_tab = 1
+
+[node name="Video" type="TabBar" parent="OptionContainer/TabContainer"]
+visible = false
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="General_Label" type="Label" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 2.0
+offset_right = 95.0
+offset_bottom = 31.0
+text = "General"
+
+[node name="Resolution_Label" type="Label" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 42.0
+offset_right = 173.0
+offset_bottom = 68.0
+text = "Resolution :"
+
+[node name="Resolution_Optionbutton" type="OptionButton" parent="OptionContainer/TabContainer/Video"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 26.0
+offset_top = 72.5
+offset_right = 210.0
+offset_bottom = 103.5
+item_count = 10
+popup/item_0/text = "640x480"
+popup/item_0/id = 0
+popup/item_1/text = "800x600"
+popup/item_1/id = 1
+popup/item_2/text = "1024x768"
+popup/item_2/id = 2
+popup/item_3/text = "1280x720"
+popup/item_3/id = 3
+popup/item_4/text = "1366x768"
+popup/item_4/id = 4
+popup/item_5/text = "1600x900"
+popup/item_5/id = 5
+popup/item_6/text = "1920x1080"
+popup/item_6/id = 6
+popup/item_7/text = "2560x1440"
+popup/item_7/id = 7
+popup/item_8/text = "3840x2160"
+popup/item_8/id = 8
+popup/item_9/text = "7680x4320"
+popup/item_9/id = 9
+
+[node name="WindowMode_Label" type="Label" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 314.0
+offset_top = 42.0
+offset_right = 434.0
+offset_bottom = 68.0
+text = "Window Mode :"
+
+[node name="WindowMode_Optionbutton" type="OptionButton" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 73.0
+offset_right = 474.0
+offset_bottom = 105.0
+
+[node name="Vsync_Label" type="Label" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 132.0
+offset_right = 145.0
+offset_bottom = 158.0
+text = "Vsync"
+
+[node name="Vsync_OptionButton" type="OptionButton" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 169.0
+offset_right = 210.0
+offset_bottom = 201.0
+item_count = 4
+popup/item_0/text = "off"
+popup/item_0/id = 0
+popup/item_1/text = "Normal"
+popup/item_1/id = 1
+popup/item_2/text = "Adaptative"
+popup/item_2/id = 2
+popup/item_3/text = "MailBox"
+popup/item_3/id = 3
+
+[node name="Color_blind" type="Label" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 131.0
+offset_right = 451.0
+offset_bottom = 157.0
+text = "Color blind mode"
+
+[node name="ColorBlind_OptionButton" type="OptionButton" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 169.0
+offset_right = 474.0
+offset_bottom = 200.0
+selected = 0
+item_count = 4
+popup/item_0/text = "OFF"
+popup/item_0/id = 0
+popup/item_1/text = "Protanopia"
+popup/item_1/id = 1
+popup/item_2/text = "Deuteranopia"
+popup/item_2/id = 2
+popup/item_3/text = "Tritanopia"
+popup/item_3/id = 3
+
+[node name="Graphics_Label" type="Label" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 256.0
+offset_right = 103.0
+offset_bottom = 285.0
+text = "Graphics"
+
+[node name="Preset_HSlider" type="HSlider" parent="OptionContainer/TabContainer/Video"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 342.0
+offset_right = 378.0
+offset_bottom = 358.0
+max_value = 20.0
+step = 5.0
+value = 5.0
+
+[node name="Preset_Label" type="Label" parent="OptionContainer/TabContainer/Video/Preset_HSlider"]
+layout_mode = 0
+offset_top = -24.0
+offset_right = 352.0
+offset_bottom = -1.0
+text = " Low  	   medium          high 	    very high      ultra"
+
+[node name="Sound" type="TabBar" parent="OptionContainer/TabContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="General_Label" type="Label" parent="OptionContainer/TabContainer/Sound"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 46.0
+offset_right = 48.0
+offset_bottom = 69.0
+text = "General volume :"
+
+[node name="General_HScrollBar" type="HScrollBar" parent="OptionContainer/TabContainer/Sound"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = 78.0
+offset_right = 458.0
+offset_bottom = 94.0
+value = 70.0
+rounded = true
+
+[node name="Scroll_Label" type="Label" parent="OptionContainer/TabContainer/Sound/General_HScrollBar"]
+layout_mode = 0
+offset_left = 456.0
+offset_top = -5.0
+offset_right = 489.0
+offset_bottom = 21.0
+text = "70%"
+
+[node name="Music_Label" type="Label" parent="OptionContainer/TabContainer/Sound"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 99.0
+offset_right = 142.0
+offset_bottom = 125.0
+text = "Music volume :"
+
+[node name="Music_HScrollBar" type="HScrollBar" parent="OptionContainer/TabContainer/Sound"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = 124.0
+offset_right = 458.0
+offset_bottom = 140.0
+value = 67.0
+rounded = true
+
+[node name="Scroll_Label" type="Label" parent="OptionContainer/TabContainer/Sound/Music_HScrollBar"]
+layout_mode = 0
+offset_left = 456.0
+offset_top = -5.0
+offset_right = 489.0
+offset_bottom = 21.0
+text = "67%"
+
+[node name="SFX_Label" type="Label" parent="OptionContainer/TabContainer/Sound"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 146.0
+offset_right = 142.0
+offset_bottom = 172.0
+text = "SFX volume :"
+
+[node name="SFX_HScrollBar" type="HScrollBar" parent="OptionContainer/TabContainer/Sound"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = 171.0
+offset_right = 458.0
+offset_bottom = 187.0
+value = 67.0
+rounded = true
+
+[node name="Scroll_Label" type="Label" parent="OptionContainer/TabContainer/Sound/SFX_HScrollBar"]
+layout_mode = 0
+offset_left = 456.0
+offset_top = -5.0
+offset_right = 489.0
+offset_bottom = 21.0
+text = "67%"
+
+[node name="SFX_Label2" type="Label" parent="OptionContainer/TabContainer/Sound"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 195.0
+offset_right = 142.0
+offset_bottom = 221.0
+text = "Splash volume :"
+
+[node name="Splash_HScrollBar" type="HScrollBar" parent="OptionContainer/TabContainer/Sound"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = 224.0
+offset_right = 454.0
+offset_bottom = 240.0
+value = 67.0
+rounded = true
+
+[node name="Scroll_Label" type="Label" parent="OptionContainer/TabContainer/Sound/Splash_HScrollBar"]
+layout_mode = 0
+offset_left = 456.0
+offset_top = -5.0
+offset_right = 489.0
+offset_bottom = 21.0
+text = "67%"
+
+[node name="Container" type="HBoxContainer" parent="OptionContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="Apply_button" type="Button" parent="OptionContainer/Container"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "Apply
+"
+
+[node name="Return_button" type="Button" parent="OptionContainer/Container"]
+layout_mode = 2
+text = "Return
+"
+
+[node name="TrainingButton" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 558.0
+offset_top = 53.0
+offset_right = 737.0
+offset_bottom = 116.0
+theme_override_font_sizes/font_size = 40
+text = "Train:Off"
+
+[node name="Button" type="Button" parent="."]
+visible = false
+offset_left = 607.0
+offset_top = 5.0
+offset_right = 1149.0
+offset_bottom = 150.0
+theme_override_font_sizes/font_size = 100
+text = "Leveled Up"
+
+[node name="zen_mode" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 393.0
+offset_top = 52.0
+offset_right = 547.0
+offset_bottom = 115.0
+theme_override_font_sizes/font_size = 40
+text = "Normal"
+
+[connection signal="pressed" from="Background2/Start_Train/VBoxContainer/HBoxContainer/Start" to="Background2/Start_Train" method="_on_Start_pressed"]
+[connection signal="pressed" from="Background2/Start_Train/VBoxContainer/HBoxContainer/Stats" to="Background2/Start_Train" method="_on_stats_pressed"]
+[connection signal="pressed" from="Background2/Start_Train/VBoxContainer/Back" to="Background2/Control" method="_on_Back_pressed"]
+[connection signal="pressed" from="Background2/Control/Start" to="Background2/Control" method="_on_start_pressed"]
+[connection signal="pressed" from="Background2/Control/Stats" to="Background2/Control" method="_on_stats_pressed"]
+[connection signal="pressed" from="Background2/Control/Personalize" to="Background2/Control" method="_on_personalize_pressed"]
+[connection signal="pressed" from="Background2/Control/Settings" to="Background2/Control" method="_on_settings_pressed"]
+[connection signal="pressed" from="Background2/Control/Exit" to="Background2/Control" method="_on_Exit_pressed"]
+[connection signal="pressed" from="Background2/Personalize/Background1" to="Background2/Control" method="_on_Background1_pressed"]
+[connection signal="pressed" from="Background2/Personalize/Background2" to="Background2/Control" method="_on_Background2_pressed"]
+[connection signal="pressed" from="Background2/Personalize/Background3" to="Background2/Control" method="_on_Background3_pressed"]
+[connection signal="pressed" from="Background2/Personalize/Background4" to="Background2/Control" method="_on_background_4_pressed"]
+[connection signal="pressed" from="Background2/Personalize/Background5" to="Background2/Control" method="_on_background_5_pressed"]
+[connection signal="pressed" from="Background2/Personalize/colors1" to="Background2/Control" method="_on_colors_1_pressed"]
+[connection signal="pressed" from="Background2/Personalize/colors2" to="Background2/Control" method="_on_colors_2_pressed"]
+[connection signal="pressed" from="Background2/Personalize/colors3" to="Background2/Control" method="_on_colors_3_pressed"]
+[connection signal="pressed" from="Background2/Personalize/Back" to="Background2/Control" method="_on_Back_pressed"]
+[connection signal="pressed" from="Background2/Personalize/slash1" to="Background2/Control" method="_on_slash_1_pressed"]
+[connection signal="pressed" from="Background2/Personalize/slash2" to="Background2/Control" method="_on_slash_2_pressed"]
+[connection signal="pressed" from="Background2/Personalize/slash3" to="Background2/Control" method="_on_slash_3_pressed"]
+[connection signal="pressed" from="Background2/Levels/Back" to="Background2/Control" method="_on_Back_pressed"]
+[connection signal="pressed" from="LanguageSelector/Selector" to="LanguageSelector" method="_on_Button_pressed"]
+[connection signal="value_changed" from="OptionContainer/TabContainer/Sound/General_HScrollBar" to="OptionContainer/TabContainer/Sound/General_HScrollBar/Scroll_Label" method="_on_h_scroll_bar_value_changed"]
+[connection signal="value_changed" from="OptionContainer/TabContainer/Sound/Music_HScrollBar" to="OptionContainer/TabContainer/Sound/Music_HScrollBar/Scroll_Label" method="_on_h_scroll_bar_value_changed"]
+[connection signal="value_changed" from="OptionContainer/TabContainer/Sound/SFX_HScrollBar" to="OptionContainer/TabContainer/Sound/SFX_HScrollBar/Scroll_Label" method="_on_h_scroll_bar_value_changed"]
+[connection signal="value_changed" from="OptionContainer/TabContainer/Sound/Splash_HScrollBar" to="OptionContainer/TabContainer/Sound/Splash_HScrollBar/Scroll_Label" method="_on_h_scroll_bar_value_changed"]
+[connection signal="pressed" from="OptionContainer/Container/Apply_button" to="OptionContainer" method="_on_apply_button_pressed"]
+[connection signal="pressed" from="OptionContainer/Container/Return_button" to="Background2/Control" method="_on_return_button_pressed"]
+[connection signal="pressed" from="TrainingButton" to="Background2/Control" method="_on_training_button_pressed"]
+[connection signal="pressed" from="Button" to="Background2/Control" method="_on_button_pressed"]
+[connection signal="pressed" from="zen_mode" to="Background2/Control" method="_on_zen_mode_pressed"]

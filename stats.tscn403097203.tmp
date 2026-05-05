@@ -1,0 +1,59 @@
+[gd_scene load_steps=4 format=3 uid="uid://bnw3atg362wvk"]
+
+[ext_resource type="Texture2D" uid="uid://b3hsworr8ixe0" path="res://assets/bgcats.jpg" id="1_qkx3n"]
+[ext_resource type="Script" uid="uid://clgc20yr5her4" path="res://stats.gd" id="2_74t8q"]
+
+[sub_resource type="FontFile" id="FontFile_74t8q"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/54/0/ascent = 0.0
+cache/0/54/0/descent = 0.0
+cache/0/54/0/underline_position = 0.0
+cache/0/54/0/underline_thickness = 0.0
+cache/0/54/0/scale = 1.0
+cache/0/69/0/ascent = 0.0
+cache/0/69/0/descent = 0.0
+cache/0/69/0/underline_position = 0.0
+cache/0/69/0/underline_thickness = 0.0
+cache/0/69/0/scale = 1.0
+cache/0/111/0/ascent = 0.0
+cache/0/111/0/descent = 0.0
+cache/0/111/0/underline_position = 0.0
+cache/0/111/0/underline_thickness = 0.0
+cache/0/111/0/scale = 1.0
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(1.1714, -1.33485)
+scale = Vector2(0.719261, 0.539446)
+texture = ExtResource("1_qkx3n")
+centered = false
+
+[node name="Label" type="Label" parent="Background"]
+offset_left = 482.201
+offset_top = 206.387
+offset_right = 1123.21
+offset_bottom = 449.387
+theme_override_fonts/font = SubResource("FontFile_74t8q")
+theme_override_font_sizes/font_size = 111
+text = "Word:Slasher"
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="Background"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 434.0
+offset_top = 395.0
+offset_right = 1177.0
+offset_bottom = 607.0
+script = ExtResource("2_74t8q")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background/Control"]
+offset_left = -435.629
+offset_top = -392.526
+offset_right = -395.629
+offset_bottom = -352.526

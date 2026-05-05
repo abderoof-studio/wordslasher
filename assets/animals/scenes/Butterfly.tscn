@@ -1,0 +1,50 @@
+[gd_scene load_steps=6 format=3 uid="uid://dgr2nib5e1c8c"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u2rp4"]
+load_path = "res://.godot/imported/butterfly.png-aa0ad72ea4d21c3fdbee0ee9dedf88a4.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lmw7u"]
+load_path = "res://.godot/imported/butterfly.png-aa0ad72ea4d21c3fdbee0ee9dedf88a4.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yegrg"]
+load_path = "res://.godot/imported/butterfly.png-aa0ad72ea4d21c3fdbee0ee9dedf88a4.ctex"
+
+[node name="Butterfly" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(0.49999523, 5.5000057)
+scale = Vector2(0.1699248, 0.20877194)
+texture = SubResource("CompressedTexture2D_u2rp4")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-30.999998, 4.000005)
+scale = Vector2(0.18543045, 0.20917432)
+texture = SubResource("CompressedTexture2D_lmw7u")
+region_enabled = true
+region_rect = Rect2(1.26559, 5.84145, 302.70377, 545.92505)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(26.000002, 5.4999967)
+scale = Vector2(0.16393444, 0.21480146)
+texture = SubResource("CompressedTexture2D_yegrg")
+region_enabled = true
+region_rect = Rect2(321.08807, -0.319973, 305.2835, 554.7796)

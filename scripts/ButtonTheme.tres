@@ -1,0 +1,60 @@
+[gd_resource type="Theme" load_steps=9 format=3 uid="uid://prgwgijc2fe5"]
+
+[ext_resource type="FontFile" uid="uid://c2jtp2ujl5xih" path="res://assets/NotoSansArabic-Medium.ttf" id="1_cubbg"]
+[ext_resource type="FontFile" uid="uid://cf0qxrbceyijg" path="res://assets/NotoSansJP-Medium.ttf" id="2_pi72d"]
+
+[sub_resource type="FontVariation" id="FontVariation_se5ww"]
+fallbacks = Array[Font]([ExtResource("2_pi72d")])
+base_font = ExtResource("1_cubbg")
+
+[sub_resource type="FontVariation" id="FontVariation_id1bo"]
+base_font = SubResource("FontVariation_se5ww")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cubbg"]
+bg_color = Color(0, 0.709804, 0.486275, 1)
+skew = Vector2(0.5, 0)
+corner_radius_top_left = 20
+corner_radius_bottom_right = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_81i7x"]
+bg_color = Color(7.21961e-07, 0.709524, 0.484442, 1)
+skew = Vector2(0.5, 0)
+corner_radius_top_left = 20
+corner_radius_bottom_right = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0fnyq"]
+bg_color = Color(0.12156863, 0.63529414, 1, 1)
+skew = Vector2(0.5, 0)
+corner_radius_top_left = 20
+corner_radius_bottom_right = 20
+corner_detail = 12
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 15
+
+[sub_resource type="FontFile" id="FontFile_cubbg"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/99/0/ascent = 0.0
+cache/0/99/0/descent = 0.0
+cache/0/99/0/underline_position = 0.0
+cache/0/99/0/underline_thickness = 0.0
+cache/0/99/0/scale = 1.0
+
+[resource]
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 69
+Button/fonts/font = SubResource("FontVariation_id1bo")
+Button/styles/disabled = null
+Button/styles/focus = SubResource("StyleBoxFlat_cubbg")
+Button/styles/hover = SubResource("StyleBoxFlat_81i7x")
+Button/styles/normal = SubResource("StyleBoxFlat_0fnyq")
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/font_sizes/font_size = 40
+TabBar/colors/font_selected_color = Color(0, 0.8627451, 0.99607843, 1)
+TabBar/font_sizes/font_size = 99
+TabBar/fonts/font = SubResource("FontFile_cubbg")
+TabContainer/colors/font_selected_color = Color(0, 0.8627451, 0.99607843, 1)
+TabContainer/font_sizes/font_size = 30

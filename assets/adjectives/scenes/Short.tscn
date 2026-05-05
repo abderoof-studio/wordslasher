@@ -1,0 +1,90 @@
+[gd_scene load_steps=8 format=3 uid="uid://dsrlfy8scche1"]
+
+[ext_resource type="Texture2D" uid="uid://by3v5vippvpnc" path="res://assets/images/color black.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_t25a7"]
+load_path = "res://.godot/imported/hair.PNG-17bbd04f5470bec0d1c0fd58c3cb6971.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="Animation" id="Animation_ilvsm"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite0:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.06666667, 0.96666664),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1.0357143, 1.3748624), Vector2(0.92857146, 0.69724774)]
+}
+
+[sub_resource type="Animation" id="Animation_kt5iv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite0:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.0357143, 1.3748624)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dt4b6"]
+_data = {
+&"RESET": SubResource("Animation_kt5iv"),
+&"idle": SubResource("Animation_ilvsm")
+}
+
+[node name="short hair" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(4.7683716e-07, -0.034996033)
+scale = Vector2(1.0357143, 1.3748624)
+texture = SubResource("CompressedTexture2D_t25a7")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-32, -4)
+scale = Vector2(1.12684, 1.20382)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 54.4653, 98.7244)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(29, -0.999999)
+scale = Vector2(1.26768, 1.01075)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(56.2972, 5.57443, 40.5991, 93.1554)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_dt4b6")
+}

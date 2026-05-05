@@ -1,0 +1,64 @@
+[gd_scene load_steps=4 format=3 uid="uid://di8r5htor3flq"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="2"]
+load_path = "res://.godot/imported/4.png-c61ea8d5b2e4cf32af68e7f07d4155c3.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Avocado" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-7.5, -4.5)
+scale = Vector2(0.555, 0.665)
+texture = SubResource("2")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-46.2479, 8.58307e-06)
+scale = Vector2(0.568349, 0.650246)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(-51.2547, 4.78604, 161.792, 203.634)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(28, -1.5)
+scale = Vector2(0.659575, 0.644444)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(110.537, -9.16151, 94.8433, 225.95)
+
+[node name="Body3" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite3" type="Sprite2D" parent="Body3"]
+position = Vector2(-6.72851, -28.5)
+scale = Vector2(0.597896, 0.598214)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(21.3723, 4.78604, 163, 112.714)
+
+[node name="Body4" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite4" type="Sprite2D" parent="Body4"]
+position = Vector2(-9.11784, 32.5)
+scale = Vector2(0.591895, 0.618421)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(1, 119.25, 193.6, 79.2)

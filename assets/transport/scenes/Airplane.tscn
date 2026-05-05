@@ -1,0 +1,64 @@
+[gd_scene load_steps=4 format=3 uid="uid://dplu1c1chxmvh"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_umps2"]
+
+[sub_resource type="CompressedTexture2D" id="2"]
+load_path = "res://.godot/imported/Airplane.PNG-d7cda5af2c60c98c9ec3ce618febfdce.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Airplane" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1_umps2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-6.000002, 9.5)
+scale = Vector2(0.37195122, 0.57476634)
+texture = SubResource("2")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-30.000002, 3.0860677)
+scale = Vector2(0.38297868, 0.5824368)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(2, 0.5, 188, 192.02283)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(30.5, 8.500001)
+scale = Vector2(0.35, 0.5586854)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(190, 1.5, 140, 213)
+
+[node name="Body3" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite3" type="Sprite2D" parent="Body3"]
+position = Vector2(-4.500001, -25.504122)
+scale = Vector2(0.3693694, 0.5815485)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(-3, 0.6108246, 333, 98)
+
+[node name="Body4" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite4" type="Sprite2D" parent="Body4"]
+position = Vector2(-12.000004, 38.5)
+scale = Vector2(0.37288135, 0.57522124)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(1, 97.5, 295, 113)

@@ -1,0 +1,260 @@
+[gd_scene load_steps=17 format=3 uid="uid://bg25qeby4esar"]
+
+[ext_resource type="Texture2D" uid="uid://b156nxn5ar522" path="res://assets/bg (3).png" id="1_6qgf0"]
+[ext_resource type="Theme" uid="uid://prgwgijc2fe5" path="res://scripts/ButtonTheme.tres" id="1_bofkp"]
+[ext_resource type="Script" uid="uid://vq8xfiotwghp" path="res://scenes/levels.gd" id="2_bq38n"]
+[ext_resource type="Theme" uid="uid://bxffn4blj2ctp" path="res://scripts/Language.tres" id="4_3xxcg"]
+[ext_resource type="FontFile" uid="uid://c2jtp2ujl5xih" path="res://assets/NotoSansArabic-Medium.ttf" id="4_87iub"]
+[ext_resource type="FontFile" uid="uid://cf0qxrbceyijg" path="res://assets/NotoSansJP-Medium.ttf" id="5_3xxcg"]
+[ext_resource type="Script" uid="uid://bnd0jrmxn3aiw" path="res://scenes/progress_bar.gd" id="6_c31br"]
+[ext_resource type="Script" uid="uid://d2hf2yfvfgh35" path="res://scripts/inputproc.gd" id="7_87iub"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hsi3f"]
+bg_color = Color(0.937255, 0.866667, 0.737255, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.243137, 0.137255, 0.0470588, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_65v2a"]
+bg_color = Color(0.937255, 0.866667, 0.737255, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.243137, 0.137255, 0.0509804, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="FontVariation" id="FontVariation_u0tvx"]
+fallbacks = Array[Font]([ExtResource("5_3xxcg")])
+base_font = ExtResource("4_87iub")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ipr8u"]
+bg_color = Color(0.941176, 0.862745, 0.737255, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.239216, 0.137255, 0.0431373, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6vshd"]
+bg_color = Color(0.819608, 0.419608, 0.2, 0.564706)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1881u"]
+load_path = "res://.godot/imported/hud_char.png-39fa38fd86d349d522dde5c649821a78.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_abt0f"]
+bg_color = Color(0, 0, 0, 1)
+skew = Vector2(1, 0)
+border_width_left = 14
+border_width_top = 14
+border_color = Color(0.833647, 0, 0.35794, 1)
+border_blend = true
+corner_detail = 20
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sh6ik"]
+load_path = "res://.godot/imported/logo_no_bg.png-f715f7e5ee0abb9a868d091d31edbbae.ctex"
+
+[node name="Play_train" type="Node2D"]
+
+[node name="Background2" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(3.1714, -1.33485)
+scale = Vector2(1.0046, 1.00772)
+texture = ExtResource("1_6qgf0")
+centered = false
+metadata/movie_file = "movie1.avi"
+
+[node name="ColorRect" type="ColorRect" parent="Background2"]
+visible = false
+offset_right = 1927.9598
+offset_bottom = 1092.8976
+
+[node name="Levels" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 965.5874
+offset_top = 542.834
+offset_right = 965.5874
+offset_bottom = 542.834
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_bofkp")
+script = ExtResource("2_bq38n")
+
+[node name="SearchBar" type="LineEdit" parent="Levels"]
+layout_mode = 0
+offset_left = -291.58743
+offset_top = -493.83398
+offset_right = 263.41257
+offset_bottom = -378.83398
+theme_override_colors/font_color = Color(1, 0.7058824, 0.8117647, 1)
+theme_override_colors/font_placeholder_color = Color(0.823529, 0.415686, 0.2, 1)
+theme_override_font_sizes/font_size = 69
+theme_override_styles/normal = SubResource("StyleBoxFlat_hsi3f")
+theme_override_styles/focus = SubResource("StyleBoxFlat_65v2a")
+placeholder_text = "SEARCH..."
+
+[node name="Button List" type="VBoxContainer" parent="Levels"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -782.0
+offset_top = -289.5
+offset_right = 782.0
+offset_bottom = 289.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="FlowContainer" type="FlowContainer" parent="Levels/Button List"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme_override_constants/h_separation = 30
+theme_override_constants/v_separation = 30
+
+[node name="test1" type="Button" parent="Levels/Button List/FlowContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Alphabet"
+
+[node name="test2" type="Button" parent="Levels/Button List/FlowContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Animals"
+
+[node name="test3" type="Button" parent="Levels/Button List/FlowContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Animals sadasdasdasd"
+
+[node name="Label" type="Label" parent="Levels"]
+layout_mode = 0
+offset_left = -203.5874
+offset_top = -406.83398
+offset_right = 101.4126
+offset_bottom = -260.83398
+theme = ExtResource("4_3xxcg")
+theme_override_font_sizes/font_size = 69
+text = "Lesson: 0"
+
+[node name="LeftButton" type="Button" parent="Levels"]
+layout_mode = 0
+offset_left = -396.5874
+offset_top = 279.16602
+offset_right = -339.5874
+offset_bottom = 490.16602
+scale = Vector2(1.1690671, 1.0509336)
+text = "<"
+
+[node name="RightButton" type="Button" parent="Levels"]
+layout_mode = 0
+offset_left = 198.4126
+offset_top = 286.16602
+offset_right = 255.4126
+offset_bottom = 497.16602
+text = ">"
+
+[node name="Back" type="Button" parent="Levels"]
+layout_mode = 0
+offset_left = -169.5874
+offset_top = 285.16602
+offset_right = 58.41249
+offset_bottom = 496.16602
+text = "Back"
+
+[node name="zen_mode" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 258.0
+offset_top = 56.0
+offset_right = 412.0
+offset_bottom = 149.0
+theme = ExtResource("1_bofkp")
+theme_override_fonts/font = SubResource("FontVariation_u0tvx")
+theme_override_font_sizes/font_size = 40
+text = "Normal"
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+offset_left = 1366.0
+offset_top = 56.0
+offset_right = 1771.0
+offset_bottom = 147.0003
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/background = SubResource("StyleBoxFlat_ipr8u")
+theme_override_styles/fill = SubResource("StyleBoxFlat_6vshd")
+script = ExtResource("6_c31br")
+
+[node name="Sprite2D" type="Sprite2D" parent="ProgressBar"]
+position = Vector2(465.756, 42.6363)
+scale = Vector2(0.194073, 0.247452)
+texture = SubResource("CompressedTexture2D_1881u")
+
+[node name="gingerLevel" type="Label" parent="ProgressBar"]
+layout_mode = 0
+offset_left = 455.0
+offset_top = 89.0
+offset_right = 475.0
+offset_bottom = 131.0
+theme_override_font_sizes/font_size = 30
+text = "1"
+
+[node name="Label" type="Label" parent="ProgressBar"]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.00160265
+anchor_top = -0.114239
+anchor_right = 0.0103526
+anchor_bottom = -0.114239
+offset_left = -1004.75977
+offset_top = 156.8479
+offset_right = -114.30352
+offset_bottom = 399.84787
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 137
+theme_override_styles/normal = SubResource("StyleBoxFlat_abt0f")
+text = "Word:Slasher"
+metadata/_edit_use_anchors_ = true
+
+[node name="Wordslasher_logo" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(270.00003, 984)
+scale = Vector2(0.57212776, 0.5607377)
+texture = SubResource("CompressedTexture2D_sh6ik")
+
+[node name="LineInput" type="Node2D" parent="."]
+position = Vector2(1.1714, 4)
+scale = Vector2(1.00616, 1.01389)
+script = ExtResource("7_87iub")
+
+[node name="Line2D" type="Line2D" parent="LineInput"]
+
+[connection signal="pressed" from="Levels/LeftButton" to="Levels" method="_on_left_button_pressed"]
+[connection signal="pressed" from="Levels/RightButton" to="Levels" method="_on_right_button_pressed"]
+[connection signal="pressed" from="Levels/Back" to="Levels" method="_on_back_pressed"]

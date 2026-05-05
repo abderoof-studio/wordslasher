@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3 uid="uid://dlk0lhl0opui7"]
+
+[ext_resource type="Texture2D" uid="uid://wtp84v4t7v64" path="res://assets/bgcats.jpg" id="1_ej1jc"]
+
+[node name="ModeCard" type="Node2D"]
+
+[node name="Button" type="Button" parent="."]
+offset_right = 241.0
+offset_bottom = 321.0
+
+[node name="TextureRect" type="TextureRect" parent="Button"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 7.0
+offset_right = 1924.0
+offset_bottom = 1087.0
+scale = Vector2(0.119999014, 0.19999969)
+texture = ExtResource("1_ej1jc")
+
+[node name="Label" type="Label" parent="Button"]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 134.0
+offset_right = 215.0
+offset_bottom = 229.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 50
+theme_override_constants/shadow_offset_y = 50
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 69
+text = "Write"
+
+[node name="Label2" type="Label" parent="Button"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 230.0
+offset_right = 224.0
+offset_bottom = 305.0
+text = "This is a mode where you 
+slice the words instead
+of the images. "

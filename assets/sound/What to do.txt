@@ -1,0 +1,9 @@
+Your Category is jobs, 
+
+Get 20 mp3 of your category.
+
+Example a Doctor.mp3, which just says the word doctor 
+in your Given Language... 
+
+Here's a video of how I did it...
+

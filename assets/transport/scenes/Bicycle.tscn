@@ -1,0 +1,87 @@
+[gd_scene load_steps=8 format=3 uid="uid://bwn3aik6yjqt3"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gkyyr"]
+load_path = "res://.godot/imported/Bicycle.PNG-a0a08389952038155e277c70c2fbdfe8.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.6679
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k5f24"]
+load_path = "res://.godot/imported/9.png-d0505322d056d17447b46a6591259ad2.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bt0js"]
+load_path = "res://.godot/imported/9.png-d0505322d056d17447b46a6591259ad2.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s5bb5"]
+load_path = "res://.godot/imported/9.png-d0505322d056d17447b46a6591259ad2.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oqidn"]
+load_path = "res://.godot/imported/9.png-d0505322d056d17447b46a6591259ad2.ctex"
+
+[node name="Bicycle" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.0
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(16.372704, -7.1161375)
+rotation = 0.00732265
+scale = Vector2(0.85938835, 0.89298373)
+texture = SubResource("CompressedTexture2D_gkyyr")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(19, -4)
+rotation = -3.18732
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(44.4881, -6.63828)
+rotation = -0.0189082
+scale = Vector2(0.655487, 0.665572)
+texture = SubResource("CompressedTexture2D_k5f24")
+region_enabled = true
+region_rect = Rect2(96, 0.712374, 73, 197.788)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(-7.38062, -5.31168)
+rotation = -0.00988817
+scale = Vector2(0.629624, 0.665594)
+texture = SubResource("CompressedTexture2D_bt0js")
+region_enabled = true
+region_rect = Rect2(27, 0.52684, 72.996, 199.824)
+
+[node name="Body3" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite3" type="Sprite2D" parent="Body3"]
+position = Vector2(22.0012, -31.3699)
+rotation = -6.28366
+scale = Vector2(0.685263, 0.693243)
+texture = SubResource("CompressedTexture2D_s5bb5")
+region_enabled = true
+region_rect = Rect2(13, 0.712374, 179, 123.788)
+
+[node name="Body4" type="RigidBody2D" parent="."]
+visible = false
+position = Vector2(-7, -95)
+gravity_scale = 14.0
+
+[node name="Sprite4" type="Sprite2D" parent="Body4"]
+position = Vector2(26.5034, 135.872)
+rotation = 6.28369
+scale = Vector2(0.661215, 0.678849)
+texture = SubResource("CompressedTexture2D_oqidn")
+region_enabled = true
+region_rect = Rect2(18.996, 133.5, 159, 69)

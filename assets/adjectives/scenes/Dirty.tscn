@@ -1,0 +1,57 @@
+[gd_scene load_steps=6 format=3 uid="uid://thlq2y5fept1"]
+
+[ext_resource type="Texture2D" uid="uid://cxksltf1vaidm" path="res://assets/images/fish.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qgaj6"]
+load_path = "res://.godot/imported/foot.PNG-9655519f09d16b0ae68442b536a32218.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qla1k"]
+load_path = "res://.godot/imported/cofee.PNG-412ff65cfc5a3f61fa92aa856ee0eb00.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Dirty" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-2.1457672e-06, 1)
+scale = Vector2(0.92307687, 0.77669907)
+texture = SubResource("CompressedTexture2D_qgaj6")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(2, -18)
+scale = Vector2(0.6507937, 0.5737705)
+texture = SubResource("CompressedTexture2D_qla1k")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-29, -7)
+scale = Vector2(0.567251, 0.663968)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0.216461, 28.0834, 93.2037, 127.196)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(30, -4)
+scale = Vector2(0.525862, 0.711409)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(84.0468, 19.7182, 116.231, 149.126)

@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Language: ara\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+Language: Ara,Language: Arabic,言語：アラビア語,Idioma: Árabe,Langue : Arabe
+msgid "Language: Ara"
+msgstr "العربية"
+
+msgid "Language: Eng"
+msgstr "الإنجليزية"
+
+msgid "Language: Spa"
+msgstr "الإسبانية"
+
+msgid "Language: Jap"
+msgstr "اليابانية"
+
+msgid "Language: Tra"
+msgstr "التحويل الصوتي"
+
+msgid "Language: Hir"
+msgstr "هيراغانا"
+
+msgid "Start"
+msgstr "ابدأ"
+
+msgid "Stats"
+msgstr "الإحصائيات"
+
+msgid "Personalize"
+msgstr "تخصيص"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Credits"
+msgstr "الشكر والتقدير"
+
+msgid "Exit"
+msgstr "خروج"
+
+msgid "Language:"
+msgstr "اللغة:"
+
+msgid "English"
+msgstr "الإنجليزية"
+
+msgid "Arabic"
+msgstr "العربية"
+
+msgid "Transliteration"
+msgstr "الترجمة الصوتية"
+
+msgid "Japanese"
+msgstr "اليابانية"
+
+msgid "Hiragana"
+msgstr "هيراغانا"
+
+msgid "Spanish"
+msgstr "الإسبانية"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "Zen"
+msgstr "زن"
+
+msgid "Train: OFF"
+msgstr "تدريب: متوقف"
+
+msgid "Train: ON"
+msgstr "تدريب: يعمل"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Return"
+msgstr "رجوع"
+
+msgid "Play"
+msgstr "العب"
+
+msgid "Train"
+msgstr "تدريب"

@@ -1,0 +1,63 @@
+[gd_scene load_steps=5 format=3 uid="uid://btkd70jyrmsdy"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_skern"]
+[ext_resource type="Texture2D" uid="uid://cxksltf1vaidm" path="res://assets/images/fish.png" id="2_icdwn"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5kihx"]
+load_path = "res://.godot/imported/frog.png-1b8ec907ecfd8d8d9b1693e11c579f6c.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 149.05368
+
+[node name="Frog" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1_skern")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(2.6630402, -2.9999974)
+scale = Vector2(0.24397446, 0.29425284)
+texture = SubResource("CompressedTexture2D_5kihx")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(1.5000006, -0.2999966)
+scale = Vector2(0.22443558, 0.27335814)
+texture = SubResource("CompressedTexture2D_5kihx")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-29, -7)
+scale = Vector2(0.567251, 0.663968)
+texture = ExtResource("2_icdwn")
+region_enabled = true
+region_rect = Rect2(0.216461, 28.0834, 93.2037, 127.196)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(30, -4)
+scale = Vector2(0.525862, 0.711409)
+texture = ExtResource("2_icdwn")
+region_enabled = true
+region_rect = Rect2(84.0468, 19.7182, 116.231, 149.126)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -29.0
+offset_top = -30.0
+offset_right = 46.0
+offset_bottom = 43.0

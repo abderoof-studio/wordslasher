@@ -1,0 +1,50 @@
+[gd_scene load_steps=6 format=3 uid="uid://bo6poco2ner5n"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_erca6"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_piq0a"]
+load_path = "res://.godot/imported/Pink Snake Heart 200px.png-e8f735e8bd8bb9fd3a9cd1f8eb66e3b6.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bgaqv"]
+load_path = "res://.godot/imported/Pink Snake Heart 200px.png-e8f735e8bd8bb9fd3a9cd1f8eb66e3b6.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jn5o3"]
+load_path = "res://.godot/imported/Pink Snake Heart 200px.png-e8f735e8bd8bb9fd3a9cd1f8eb66e3b6.ctex"
+
+[node name="Pink" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1_erca6")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-0.500001, -2)
+scale = Vector2(0.625, 0.69)
+texture = SubResource("CompressedTexture2D_piq0a")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body1"]
+position = Vector2(-33.5, 1.5)
+scale = Vector2(0.677083, 0.680365)
+texture = SubResource("CompressedTexture2D_bgaqv")
+region_enabled = true
+region_rect = Rect2(5.44308, -4.21114, 96.6306, 219.615)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(37, -1.00001)
+scale = Vector2(0.598291, 0.676471)
+texture = SubResource("CompressedTexture2D_jn5o3")
+region_enabled = true
+region_rect = Rect2(102.602, 0.535843, 117.128, 204.974)

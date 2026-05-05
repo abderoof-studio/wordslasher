@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bneae5gwa7o7j"]
+
+[ext_resource type="Script" uid="uid://jcqcvvw5pcgk" path="res://scenes/page_loader.gd" id="1_iqx75"]
+
+[node name="PageLoader" type="Node2D"]
+script = ExtResource("1_iqx75")

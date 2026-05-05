@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dsp4gfequi0ot"
+path="res://.godot/imported/Hamza ha.WAV-38f93172eac321aefff5af0edb6d2c70.sample"
+
+[deps]
+
+source_file="res://assets/alphabets/Arabic/sound/Hamza ha.WAV"
+dest_files=["res://.godot/imported/Hamza ha.WAV-38f93172eac321aefff5af0edb6d2c70.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

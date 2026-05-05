@@ -1,0 +1,91 @@
+[gd_scene load_steps=8 format=3 uid="uid://bibm6c83cfvl1"]
+
+[ext_resource type="Texture2D" uid="uid://b5w7c56myy0x" path="res://assets/images/cow.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_716rr"]
+load_path = "res://.godot/imported/hand.PNG-cb385ed4137bdfe14e625f1a2d38ae6c.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="Animation" id="Animation_716rr"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.06666667, 0.26666668, 0.5, 0.76666665, 0.93333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(2.5, 2.5000005), Vector2(464.99997, 9), Vector2(-13.9999695, 2.0000005), Vector2(-355.99997, -24.999998), Vector2(-5.0000305, 6)]
+}
+
+[sub_resource type="Animation" id="Animation_37huu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2.5, 2.5000005)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p4tcl"]
+_data = {
+&"RESET": SubResource("Animation_37huu"),
+&"idle": SubResource("Animation_716rr")
+}
+
+[node name="Fast" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(2.5, 2.5000005)
+scale = Vector2(0.70642203, 0.663793)
+texture = SubResource("CompressedTexture2D_716rr")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-9, 7)
+scale = Vector2(0.678082, 0.643229)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 140.655, 209.85)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(71, 6.5)
+scale = Vector2(0.607843, 0.584541)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(148.857, 0, 102.527, 207.967)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+root_node = NodePath("../Sprite0")
+libraries = {
+&"": SubResource("AnimationLibrary_p4tcl")
+}

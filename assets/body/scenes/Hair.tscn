@@ -1,0 +1,61 @@
+[gd_scene load_steps=5 format=3 uid="uid://dpq4y84mf043l"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b001ul24pet6k" path="res://assets/images/fruit/Fruit Avocado.png" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v73rk"]
+load_path = "res://.godot/imported/hair.PNG-17bbd04f5470bec0d1c0fd58c3cb6971.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 156.08011
+
+[node name="Hair" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0.9151777, 4.0183525)
+scale = Vector2(1.4836575, 1.9813147)
+texture = SubResource("CompressedTexture2D_v73rk")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(0.49999952, 2.000002)
+scale = Vector2(1.4374998, 1.8165137)
+texture = SubResource("CompressedTexture2D_v73rk")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-32.725, 1.5)
+scale = Vector2(0.58299, 0.487437)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(0, 0, 97.5781, 199.997)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(16, 0.837501)
+scale = Vector2(0.577276, 0.472906)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(96.765, 3.04203, 63.319, 191.319)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -50.0
+offset_top = -24.0
+offset_right = 169.0
+offset_bottom = 108.0

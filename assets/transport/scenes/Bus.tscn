@@ -1,0 +1,70 @@
+[gd_scene load_steps=5 format=3 uid="uid://b5u0gtan5jsk2"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://btr3tgode43wq" path="res://assets/images/numbers/number 6.png" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_b2g3s"]
+load_path = "res://.godot/imported/Bus.PNG-ee09195086c5f105da915123c12091a6.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.6679
+
+[node name="Bus" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.0
+script = ExtResource("1")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(14.000004, -7.349997)
+scale = Vector2(0.4516129, 0.60437506)
+texture = SubResource("CompressedTexture2D_b2g3s")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(19, -4)
+rotation = -6.28319
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-11, -4)
+scale = Vector2(0.505985, 0.643197)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(27, 0.712374, 68, 198.788)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(38, -8)
+scale = Vector2(0.69777, 0.586386)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(99.996, 0.350845, 74, 198)
+
+[node name="Body3" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite3" type="Sprite2D" parent="Body3"]
+position = Vector2(18, -39)
+scale = Vector2(0.545371, 0.493628)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(21, 0.712374, 175, 122.788)
+
+[node name="Body4" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite4" type="Sprite2D" parent="Body4"]
+position = Vector2(11.5, 37.0737)
+scale = Vector2(0.58642, 0.664701)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(14.996, 125.5, 162, 75)

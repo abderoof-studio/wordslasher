@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bd4ho04wdf8fi"
+path="res://.godot/imported/Dhaa Dha.WAV-9988b27829d91dd1e577df0f8deb1e80.sample"
+
+[deps]
+
+source_file="res://assets/alphabets/Arabic/sound/Dhaa Dha.WAV"
+dest_files=["res://.godot/imported/Dhaa Dha.WAV-9988b27829d91dd1e577df0f8deb1e80.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

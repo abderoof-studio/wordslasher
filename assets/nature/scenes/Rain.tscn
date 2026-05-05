@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://qy6wntlqsyh7"]
+
+[ext_resource type="Texture2D" uid="uid://by3v5vippvpnc" path="res://assets/images/color black.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7itly"]
+load_path = "res://.godot/imported/moon.PNG-63b40d126844bcb3bf23fa3fe6152861.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Moon" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(0.5, 1.9999981)
+scale = Vector2(0.6848485, 0.5775401)
+texture = SubResource("CompressedTexture2D_7itly")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-32, -4)
+scale = Vector2(1.12684, 1.20382)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 54.4653, 98.7244)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(29, -0.999999)
+scale = Vector2(1.26768, 1.01075)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(56.2972, 5.57443, 40.5991, 93.1554)

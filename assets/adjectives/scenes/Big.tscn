@@ -1,0 +1,111 @@
+[gd_scene load_steps=10 format=3 uid="uid://ciu5ifgu01xop"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_00bk5"]
+load_path = "res://.godot/imported/nose.PNG-a0d9e3d6bb2d4de345b9f89859cc6afa.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lmw7u"]
+load_path = "res://.godot/imported/bluebird.png-eab9282027dc3bf6c7725c3e17de6329.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yegrg"]
+load_path = "res://.godot/imported/bluebird.png-eab9282027dc3bf6c7725c3e17de6329.ctex"
+
+[sub_resource type="Animation" id="Animation_00bk5"]
+resource_name = "grow"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite0:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.6290324, 0.7755102), Vector2(0.65322584, 0.93877566), Vector2(1.1290321, 1.3877553)]
+}
+
+[sub_resource type="Animation" id="Animation_1nij3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite0:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.6290324, 0.7755102)]
+}
+
+[sub_resource type="Animation" id="Animation_45cd2"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite0:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.6290324, 0.7755102), Vector2(0.75000006, 0.9489796), Vector2(1.1935483, 1.4183673)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_45cd2"]
+_data = {
+&"RESET": SubResource("Animation_1nij3"),
+&"grow": SubResource("Animation_00bk5"),
+&"idle": SubResource("Animation_45cd2")
+}
+
+[node name="Big Nose" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(2.0000029, -3.5000017)
+scale = Vector2(0.6290324, 0.7755102)
+texture = SubResource("CompressedTexture2D_00bk5")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-20, -10.5328)
+scale = Vector2(0.395833, 0.365805)
+texture = SubResource("CompressedTexture2D_lmw7u")
+region_enabled = true
+region_rect = Rect2(1.26559, 5.84145, 96.4634, 156.083)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(28, -6)
+scale = Vector2(0.505051, 0.404145)
+texture = SubResource("CompressedTexture2D_yegrg")
+region_enabled = true
+region_rect = Rect2(98.97, -0.319973, 99.22, 193.6)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_45cd2")
+}

@@ -1,0 +1,61 @@
+[gd_scene load_steps=5 format=3 uid="uid://bnkmk0v25qwu4"]
+
+[ext_resource type="Texture2D" uid="uid://bhmdhfin4fjh7" path="res://assets/images/fruit/Fruit PineApple.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tmpuw"]
+load_path = "res://.godot/imported/arm.PNG-4092b18a459fcf38bbd9032e61dcbad2.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 158.0791
+
+[node name="Arm" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 8.5
+script = ExtResource("2")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-7.49999, 5.649989)
+scale = Vector2(1.5067567, 1.5492647)
+texture = SubResource("CompressedTexture2D_tmpuw")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-7.5000086, 5.000004)
+scale = Vector2(1.3581079, 1.2941177)
+texture = SubResource("CompressedTexture2D_tmpuw")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 6)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 15.5
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-49.5, 4.5)
+scale = Vector2(0.942857, 0.661905)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 105.316, 210.017)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 15.5
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(26.6254, 1.5)
+scale = Vector2(0.882062, 0.661692)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(105.929, 0, 53.4199, 201.47)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -50.0
+offset_top = -24.0
+offset_right = 169.0
+offset_bottom = 108.0

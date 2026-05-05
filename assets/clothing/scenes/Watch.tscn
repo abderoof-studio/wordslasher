@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://b1msiohtvue6a"]
+
+[ext_resource type="Texture2D" uid="uid://cxksltf1vaidm" path="res://assets/images/fish.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gdmt2"]
+load_path = "res://.godot/imported/watch.PNG-205394bae58fa12c109c413f72ee752b.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Watch" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(2.0000005, 2.0000002)
+scale = Vector2(0.93548375, 0.7878788)
+texture = SubResource("CompressedTexture2D_gdmt2")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-29, -7)
+scale = Vector2(0.567251, 0.663968)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0.216461, 28.0834, 93.2037, 127.196)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(30, -4)
+scale = Vector2(0.525862, 0.711409)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(84.0468, 19.7182, 116.231, 149.126)

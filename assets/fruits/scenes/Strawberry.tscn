@@ -1,0 +1,65 @@
+[gd_scene load_steps=5 format=3 uid="uid://cd7qhs40y5miq"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_exna0"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_exna0"]
+load_path = "res://.godot/imported/Strawberry.png-4ef5805110a48a8f07e41259d2d19a8d.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 157.81319
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gsy4n"]
+load_path = "res://.godot/imported/Strawberry Sliced 3d.png-a661ac5ae592a5a78addeef9dc0558ba.ctex"
+
+[node name="Lemon" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 9.2
+script = ExtResource("1_exna0")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-4.7124987, -6.52)
+scale = Vector2(1.0271249, 1.0752001)
+texture = SubResource("CompressedTexture2D_exna0")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-2.5, -4)
+scale = Vector2(0.75500005, 0.89000005)
+texture = SubResource("CompressedTexture2D_exna0")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(-2, -2)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 18.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-19, 2)
+scale = Vector2(0.292308, 0.561225)
+texture = SubResource("CompressedTexture2D_gsy4n")
+region_enabled = true
+region_rect = Rect2(0, 0, 195, 196.001)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 18.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(28, -4)
+rotation = -0.322031
+scale = Vector2(-0.263658, 0.532781)
+texture = SubResource("CompressedTexture2D_gsy4n")
+region_enabled = true
+region_rect = Rect2(0, 0, 195, 196.001)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -69.0
+offset_top = -56.0
+offset_right = 221.0
+offset_bottom = 110.0
+theme_override_font_sizes/normal_font_size = 69

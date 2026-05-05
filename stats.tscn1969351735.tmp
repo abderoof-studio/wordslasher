@@ -1,0 +1,124 @@
+[gd_scene load_steps=5 format=3 uid="uid://bnw3atg362wvk"]
+
+[ext_resource type="Texture2D" uid="uid://b3hsworr8ixe0" path="res://assets/bgcats.jpg" id="1_qkx3n"]
+[ext_resource type="Script" uid="uid://clgc20yr5her4" path="res://stats.gd" id="2_74t8q"]
+
+[sub_resource type="FontFile" id="FontFile_74t8q"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/54/0/ascent = 0.0
+cache/0/54/0/descent = 0.0
+cache/0/54/0/underline_position = 0.0
+cache/0/54/0/underline_thickness = 0.0
+cache/0/54/0/scale = 1.0
+cache/0/69/0/ascent = 0.0
+cache/0/69/0/descent = 0.0
+cache/0/69/0/underline_position = 0.0
+cache/0/69/0/underline_thickness = 0.0
+cache/0/69/0/scale = 1.0
+cache/0/111/0/ascent = 0.0
+cache/0/111/0/descent = 0.0
+cache/0/111/0/underline_position = 0.0
+cache/0/111/0/underline_thickness = 0.0
+cache/0/111/0/scale = 1.0
+
+[sub_resource type="FontFile" id="FontFile_adv4l"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/45/0/ascent = 0.0
+cache/0/45/0/descent = 0.0
+cache/0/45/0/underline_position = 0.0
+cache/0/45/0/underline_thickness = 0.0
+cache/0/45/0/scale = 1.0
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(1.1714, -1.33485)
+scale = Vector2(0.719261, 0.539446)
+texture = ExtResource("1_qkx3n")
+centered = false
+
+[node name="Label" type="Label" parent="Background"]
+offset_left = 482.201
+offset_top = 206.387
+offset_right = 1123.21
+offset_bottom = 449.387
+theme_override_fonts/font = SubResource("FontFile_74t8q")
+theme_override_font_sizes/font_size = 111
+text = "Word:Slasher"
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="Background"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 434.0
+offset_top = 395.0
+offset_right = 1177.0
+offset_bottom = 607.0
+script = ExtResource("2_74t8q")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Background/Control"]
+layout_mode = 0
+offset_left = -309.0
+offset_top = -18.0
+offset_right = 1058.0
+offset_bottom = 705.0
+
+[node name="StatsList" type="VBoxContainer" parent="Background/Control/ScrollContainer"]
+layout_mode = 2
+
+[node name="Headings" type="HBoxContainer" parent="Background/Control/ScrollContainer/StatsList"]
+layout_mode = 2
+theme_override_constants/separation = 200
+
+[node name="Word" type="Label" parent="Background/Control/ScrollContainer/StatsList/Headings"]
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontFile_adv4l")
+theme_override_font_sizes/font_size = 45
+text = "Word"
+
+[node name="Missed" type="Label" parent="Background/Control/ScrollContainer/StatsList/Headings"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "Hits"
+
+[node name="Hits" type="Label" parent="Background/Control/ScrollContainer/StatsList/Headings"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "Misses"
+
+[node name="Percentage" type="Label" parent="Background/Control/ScrollContainer/StatsList/Headings"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "Percentage %"
+
+[node name="Words" type="HBoxContainer" parent="Background/Control/ScrollContainer/StatsList"]
+layout_mode = 2
+theme_override_constants/separation = 180
+
+[node name="Word" type="Label" parent="Background/Control/ScrollContainer/StatsList/Words"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "Word"
+
+[node name="Missed" type="Label" parent="Background/Control/ScrollContainer/StatsList/Words"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "10000"
+
+[node name="Hits" type="Label" parent="Background/Control/ScrollContainer/StatsList/Words"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "Misses"
+
+[node name="Percentage" type="Label" parent="Background/Control/ScrollContainer/StatsList/Words"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+text = "100 %"

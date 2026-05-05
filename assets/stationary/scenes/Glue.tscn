@@ -1,0 +1,73 @@
+[gd_scene load_steps=5 format=3 uid="uid://b51mgbd2uxwry"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ba5lhy4rb6y7v" path="res://assets/images/numbers/number 8.png" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3lecp"]
+load_path = "res://.godot/imported/Glue.PNG-70adad8b3b77e34e03829d14caf1d4ef.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.6679
+
+[node name="Glue" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.0
+script = ExtResource("1")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(16.000002, -11.999999)
+scale = Vector2(1.0526316, 1.0309279)
+texture = SubResource("CompressedTexture2D_3lecp")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(19, -4)
+rotation = -6.28319
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-8.00001, -8)
+scale = Vector2(0.606061, 0.511211)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(27.6118, -14.3193, 66.8073, 223.804)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(31, -13)
+scale = Vector2(0.394366, 0.5)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(103, -1.48991, 71.5879, 216)
+
+[node name="Body3" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite3" type="Sprite2D" parent="Body3"]
+visible = false
+position = Vector2(13.1667, -49)
+scale = Vector2(0.563596, 0.623853)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(27.6118, -14.3193, 152.888, 109.402)
+
+[node name="Body4" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite4" type="Sprite2D" parent="Body4"]
+position = Vector2(11.7134, 24.6478)
+scale = Vector2(0.460223, 0.497313)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(25.5, 103, 149.088, 110)

@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://coy2ecshtl41s"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://banqvfi7esysr" path="res://assets/animals/horse.png" id="2_gpv4t"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Avocado" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-4.50001, -0.500001)
+scale = Vector2(0.55, 0.595)
+texture = ExtResource("2_gpv4t")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-24, 2)
+scale = Vector2(0.61622, 0.607656)
+texture = ExtResource("2_gpv4t")
+region_enabled = true
+region_rect = Rect2(0, 0, 130.882, 209.85)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(56.5, 1)
+scale = Vector2(0.538462, 0.594203)
+texture = ExtResource("2_gpv4t")
+region_enabled = true
+region_rect = Rect2(130.882, 0, 143.802, 207.967)

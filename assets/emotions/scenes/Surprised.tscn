@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3 uid="uid://csdjc8g0upbke"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_2k460"]
+[ext_resource type="Texture2D" uid="uid://bojfl2a82igk0" path="res://assets/images/color-shape green-square.png" id="2_chipo"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3d2n2"]
+load_path = "res://.godot/imported/square green bear 200.png-1df2e5d67e57460876733b16f39f2330.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_chipo"]
+load_path = "res://.godot/imported/square green bear 200.png-1df2e5d67e57460876733b16f39f2330.ctex"
+
+[node name="Green" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1_2k460")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-2, 1.5)
+scale = Vector2(0.74, 0.685)
+texture = SubResource("CompressedTexture2D_3d2n2")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-31.5, 1)
+scale = Vector2(0.708738, 0.687831)
+texture = ExtResource("2_chipo")
+region_enabled = true
+region_rect = Rect2(8.83478, 4.78604, 103.306, 189.4)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(37.5, -1.5)
+scale = Vector2(0.702381, 0.672131)
+texture = SubResource("CompressedTexture2D_chipo")
+region_enabled = true
+region_rect = Rect2(111.3, 4.10037, 84.7, 183.7)

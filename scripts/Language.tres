@@ -1,0 +1,22 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://bxffn4blj2ctp"]
+
+[ext_resource type="FontFile" uid="uid://c2jtp2ujl5xih" path="res://assets/NotoSansArabic-Medium.ttf" id="1_830k4"]
+[ext_resource type="FontFile" uid="uid://cf0qxrbceyijg" path="res://assets/NotoSansJP-Medium.ttf" id="2_sxrp7"]
+
+[sub_resource type="FontVariation" id="FontVariation_aqf8m"]
+fallbacks = Array[Font]([ExtResource("2_sxrp7")])
+base_font = ExtResource("1_830k4")
+
+[resource]
+default_font = SubResource("FontVariation_aqf8m")
+Label/colors/font_color = Color(0, 0.8627451, 0.99607843, 1)
+Label/colors/font_outline_color = Color(2.5028e-06, 0, 0.695364, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0.87451, 1)
+Label/constants/shadow_offset_x = 6
+Label/constants/shadow_offset_y = 2
+Label/fonts/font = SubResource("FontVariation_aqf8m")
+RichTextLabel/colors/font_shadow_color = Color(0, 0, 0, 1)
+RichTextLabel/constants/shadow_offset_x = 5
+RichTextLabel/constants/shadow_offset_y = 5
+RichTextLabel/font_sizes/normal_font_size = 46
+RichTextLabel/fonts/normal_font = SubResource("FontVariation_aqf8m")

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://ddtp0ry4w7bmd"]
+
+[ext_resource type="Script" uid="uid://c15ranoyfu7i4" path="res://scenes/word.gd" id="1_wyg85"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wyg85"]
+size = Vector2(176, 91)
+
+[node name="Word" type="RigidBody2D"]
+script = ExtResource("1_wyg85")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(78, 35.5)
+shape = SubResource("RectangleShape2D_wyg85")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

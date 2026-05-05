@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://c5smobxnkcvws"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1460y"]
+load_path = "res://.godot/imported/lion.png-f6d6dbcb670cb2443ec07465d035c9e3.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lmw7u"]
+load_path = "res://.godot/imported/bluebird.png-eab9282027dc3bf6c7725c3e17de6329.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yegrg"]
+load_path = "res://.godot/imported/bluebird.png-eab9282027dc3bf6c7725c3e17de6329.ctex"
+
+[node name="Lion" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(3.999999, 3.0000014)
+scale = Vector2(0.14016172, 0.17142856)
+texture = SubResource("CompressedTexture2D_1460y")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-20, -10.5328)
+scale = Vector2(0.395833, 0.365805)
+texture = SubResource("CompressedTexture2D_lmw7u")
+region_enabled = true
+region_rect = Rect2(1.26559, 5.84145, 96.4634, 156.083)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(28, -6)
+scale = Vector2(0.505051, 0.404145)
+texture = SubResource("CompressedTexture2D_yegrg")
+region_enabled = true
+region_rect = Rect2(98.97, -0.319973, 99.22, 193.6)

@@ -1,0 +1,53 @@
+Key,en,ja,es,fr
+Start,Start,スタート,Iniciar,Démarrer
+Stats,Stats,ステータス,Estadísticas,Statistiques
+Personalize,Personalize,カスタマイズ,Personalizar,Personnaliser
+Settings,Settings,設定,Configuración,Paramètres
+Credits,Credits,クレジット,Créditos,Crédits
+Exit,Exit,終了,Salir,Quitter
+
+Language: Ara,Language: Arabic,言語：アラビア語,Idioma: Árabe,Langue : Arabe
+Language: Eng,Language: English,言語：英語:,Idioma: Inglés:,Langue : Anglais
+Language: Spa,Language: Spanish,言語：スペイン語,Idioma: Español,Langue : Espagnol
+Language: Jap,Language: Japanese,言語：日本語,Idioma: Japonés,Langue : Japonais
+Language: Tra,Language: Transliteration,言語：ローマ字,Idioma: Transliteración,Langue : Translittération
+Language: Hir,Language: Hiragana,言語：ひらがな,Idioma: Hiragana,Langue : Hiragana
+
+
+English,English,英語,Inglés,Anglais
+Arabic,Arabic,アラビア語,Árabe,Arabe
+Japanese,Japanese,日本語,Japonés,Japonais
+Spanish,Spanish,スペイン語,Español,Espagnol
+Transliteration,Transliteration,ローマ字表記,Transliteración,Translittération
+Hiragana,Hiragana,ひらがな,Hiragana,Hiragana
+Normal,Normal,ノーマル,Normal,Normal
+Zen,Zen,禅,Zen,Zen
+Train:Off,Train:OFF,トレーニング：オフ,Entrenamiento: Apagado,Entraînement : Désactivé
+Train:On,Train:ON,トレーニング：オン,Entrenamiento: Encendido,Entraînement : Activé
+Apply,Apply,適用,Aplicar,Appliquer
+Return,Return,戻る,Volver,Retour
+Play,Play,プレイ,Jugar,Jouer
+Train,Train,トレーニング,Entrenar,Entraîner
+Pause,Pause,一時停止,Pausa,Pause
+Resume,Resume,再開,Reanudar,Reprendre
+Volume,Volume,音量,Volumen,Volume
+Mute,Mute,ミュート,Silenciar,Muet
+Unmute,Unmute,ミュート解除,Activar sonido,Activer le son
+Back,Back,戻る,Atrás,Retour
+Next,Next,次へ,Siguiente,Suivant
+Level,Level,レベル,Nivel,Niveau
+Score,Score,スコア,Puntuación,Score
+Time,Time,時間,Tiempo,Temps
+Best,Best,ベスト,Mejor,Meilleur
+New,New,新しい,Nuevo,Nouveau
+Continue,Continue,続ける,Continuar,Continuer
+Game Over,Game Over,ゲームオーバー,Fin del juego,Jeu terminé
+Try Again,Try Again,もう一度挑戦,Intentar de nuevo,Recommencer
+Main Menu,Main Menu,メインメニュー,Menú principal,Menu principal
+Pause Menu,Pause Menu,ポーズメニュー,Menú de pausa,Menu pause
+Resume Game,Resume Game,ゲームを再開,Reanudar juego,Reprendre la partie
+Restart Level,Restart Level,レベルを再スタート,Nivel,Redémarrer le niveau
+Restart,Restart,再スタート,Reiniciar,Redémarrer
+Are you sure you want to exit?,Are you sure you want to exit?,本当に終了しますか？,¿Estás seguro de que quieres salir?,Êtes-vous sûr de vouloir quitter ?
+Yes,Yes,はい,Sí,Oui
+No,No,いいえ,No,Non

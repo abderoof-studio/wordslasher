@@ -1,0 +1,83 @@
+[gd_scene load_steps=4 format=3 uid="uid://bqiime5o0s170"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_vlber"]
+
+[sub_resource type="CompressedTexture2D" id="2"]
+load_path = "res://.godot/imported/Peach.png-dcec6fa1b48ff2113c2ac3857517094d.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 152.5549
+
+[node name="Peach" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1_vlber")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(2.092499, -7.1999974)
+scale = Vector2(0.769075, 0.81200004)
+texture = SubResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(1.4999993, -4.999998)
+scale = Vector2(0.63500005, 0.66999996)
+texture = SubResource("2")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-35.5, 5.03034)
+scale = Vector2(0.588889, 0.732572)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(7.61755, 9.52283, 90.3824, 183)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(18, 5)
+scale = Vector2(0.550725, 0.741936)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(97, 9.6619, 69, 186)
+
+[node name="Body3" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite3" type="Sprite2D" parent="Body3"]
+position = Vector2(-12.0131, -35.5)
+scale = Vector2(0.59136, 0.652893)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(7.61755, -9.77916, 159.382, 121.302)
+
+[node name="Body4" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite4" type="Sprite2D" parent="Body4"]
+position = Vector2(-11, 45)
+scale = Vector2(0.578947, 0.623377)
+texture = SubResource("2")
+region_enabled = true
+region_rect = Rect2(7.61755, 111.837, 162.292, 77.44)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -69.0
+offset_top = -56.0
+offset_right = 221.0
+offset_bottom = 110.0
+theme_override_font_sizes/normal_font_size = 69

@@ -1,0 +1,531 @@
+[gd_scene load_steps=29 format=3 uid="uid://c644ulvjws00d"]
+
+[ext_resource type="Texture2D" uid="uid://cptkjhej4sr85" path="res://assets/images/triangle_texture.png" id="1_hnglu"]
+[ext_resource type="Script" uid="uid://d2hf2yfvfgh35" path="res://scripts/inputproc.gd" id="2_h81iu"]
+[ext_resource type="Texture2D" uid="uid://b5jytpr5qs3co" path="res://assets/hand_throw.png" id="3_tfdw4"]
+[ext_resource type="Texture2D" uid="uid://di3o2l0tc2g1u" path="res://assets/hand_grip.png" id="4_mt8uq"]
+[ext_resource type="Texture2D" uid="uid://u5bhfv63n0ef" path="res://assets/bat.png" id="5_ox26d"]
+[ext_resource type="Texture2D" uid="uid://bg3kvshq8agjp" path="res://assets/byarn.png" id="6_feg0y"]
+[ext_resource type="Theme" uid="uid://prgwgijc2fe5" path="res://scripts/ButtonTheme.tres" id="7_26ope"]
+[ext_resource type="Script" uid="uid://bp6uxr7rlsbcy" path="res://scenes/popup.gd" id="8_t15gg"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pyn6d"]
+load_path = "res://.godot/imported/bg (1).png-b39c040f579c15b2b7713436f52fb518.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f1ite"]
+load_path = "res://.godot/imported/world.jpg-170354be38466ab26925a60136ff1fed.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hnglu"]
+load_path = "res://.godot/imported/world2.jpg-8db5933a2dc3f8f857a6aeb7db2a15bd.ctex"
+
+[sub_resource type="Curve" id="Curve_d2lbc"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.99999, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_7ua8r"]
+curve = SubResource("Curve_d2lbc")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_o1uyo"]
+particle_flag_disable_z = true
+direction = Vector3(1, 1, 0)
+spread = 180.0
+initial_velocity_min = 150.0
+initial_velocity_max = 150.0
+gravity = Vector3(0, 0, 0)
+scale_min = 10.0
+scale_max = 10.0
+scale_curve = SubResource("CurveTexture_7ua8r")
+
+[sub_resource type="Curve" id="Curve_douqn"]
+_limits = [-1.0, 1.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_yt8fu"]
+curve = SubResource("Curve_douqn")
+
+[sub_resource type="Curve" id="Curve_qu6th"]
+_data = [Vector2(0.45977008, 0.97752804), 0.0, 0.0, 0, 0, Vector2(1, 0.13483143), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_mcffj"]
+curve = SubResource("Curve_qu6th")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jchbo"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(1, 20, 1)
+emission_shape = 3
+emission_box_extents = Vector3(100, 5.315, 1)
+velocity_pivot = Vector3(0.19, 0.205, 0.205)
+spread = 50.0
+initial_velocity_min = 14.309999
+initial_velocity_max = 51.129997
+gravity = Vector3(0, 45, 0)
+scale_max = 10.0
+scale_curve = SubResource("CurveTexture_mcffj")
+color = Color(0.05490196, 0.7607843, 0, 0.57254905)
+hue_variation_min = -0.46
+hue_variation_max = 0.74999994
+hue_variation_curve = SubResource("CurveTexture_yt8fu")
+anim_speed_min = -0.75
+anim_speed_max = 0.65
+anim_offset_min = 0.0155
+anim_offset_max = 0.016999999
+
+[sub_resource type="Curve" id="Curve_yt78n"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.9647888, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_2rd6h"]
+curve = SubResource("Curve_yt78n")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_lwgo5"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(5, 5, 1)
+direction = Vector3(1, 1, 0)
+spread = 180.0
+initial_velocity_min = 100.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 0, 0)
+scale_min = 20.0
+scale_max = 30.0
+scale_curve = SubResource("CurveTexture_2rd6h")
+color = Color(1.0299981e-05, 0.79648805, 0.56773835, 1)
+
+[sub_resource type="Curve" id="Curve_ic1oo"]
+_data = [Vector2(0.029239774, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_r7sob"]
+curve = SubResource("Curve_ic1oo")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_wyasm"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+gravity = Vector3(0, 0, 0)
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_r7sob")
+
+[sub_resource type="Curve" id="Curve_26i5e"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.9871795, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_y5y3l"]
+curve = SubResource("Curve_26i5e")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_lgbm4"]
+particle_flag_disable_z = true
+scale_min = 10.0
+scale_max = 10.0
+scale_curve = SubResource("CurveTexture_y5y3l")
+
+[node name="World" type="Node2D"]
+
+[node name="Background2" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1.1714, -1.33485)
+scale = Vector2(1.0046, 1.00772)
+texture = SubResource("CompressedTexture2D_pyn6d")
+centered = false
+
+[node name="Background3" type="Sprite2D" parent="Background2"]
+position = Vector2(17.746967, -16.53748)
+scale = Vector2(1.0046, 1.00772)
+texture = SubResource("CompressedTexture2D_pyn6d")
+centered = false
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1918.0
+offset_bottom = 1114.0
+
+[node name="world1" type="Sprite2D" parent="Control"]
+position = Vector2(-7.116764, -7.834962)
+rotation = 0.0007017158
+scale = Vector2(1.286324, 1.1055264)
+texture = SubResource("CompressedTexture2D_f1ite")
+centered = false
+
+[node name="world2" type="Sprite2D" parent="Control"]
+visible = false
+position = Vector2(960.5, 543.50006)
+scale = Vector2(1.2954847, 1.1051081)
+texture = SubResource("CompressedTexture2D_hnglu")
+
+[node name="CircleParticles" type="GPUParticles2D" parent="Control"]
+position = Vector2(1235.3994, 541.2777)
+rotation = 0.0007017159
+scale = Vector2(1.286324, 1.1055264)
+emitting = false
+amount = 30
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_o1uyo")
+
+[node name="wind" type="GPUParticles2D" parent="Control"]
+position = Vector2(1211.9255, 552.417)
+rotation = 0.0007017158
+scale = Vector2(14.509734, 6.898485)
+amount = 20
+lifetime = 3.0
+process_material = SubResource("ParticleProcessMaterial_jchbo")
+
+[node name="GreenParticles" type="GPUParticles2D" parent="Control"]
+position = Vector2(1245.655, 509.52234)
+rotation = 0.0007017158
+scale = Vector2(1.286324, 1.1055264)
+emitting = false
+amount = 30
+lifetime = 0.8
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_lwgo5")
+
+[node name="DamageFlash" type="ColorRect" parent="Control"]
+visible = false
+layout_mode = 0
+offset_left = -41.203983
+offset_top = -41.10592
+offset_right = 1926.6245
+offset_bottom = 1107.1852
+color = Color(0.7525803, 0, 0.26714706, 1)
+
+[node name="triangle_particles" type="GPUParticles2D" parent="Control"]
+position = Vector2(1230.2698, 541.2771)
+rotation = 0.0007017158
+scale = Vector2(1.286324, 1.1055264)
+emitting = false
+amount = 1
+texture = ExtResource("1_hnglu")
+lifetime = 0.7
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_wyasm")
+
+[node name="Home" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 825.0
+offset_top = 902.0
+offset_right = 1032.0
+offset_bottom = 1048.0
+theme = ExtResource("7_26ope")
+text = "Home"
+
+[node name="LanguageSelector" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+grow_vertical = 0
+theme = ExtResource("7_26ope")
+script = ExtResource("8_t15gg")
+
+[node name="Selector" type="Button" parent="LanguageSelector"]
+layout_mode = 0
+offset_left = 149.0
+offset_top = 47.0
+offset_right = 529.0
+offset_bottom = 152.0
+theme_override_font_sizes/font_size = 49
+text = "Language: Eng"
+
+[node name="group2" type="Control" parent="LanguageSelector"]
+visible = false
+anchors_preset = 0
+offset_left = 149.0
+offset_top = 47.0
+offset_right = 189.0
+offset_bottom = 87.0
+
+[node name="English" type="Button" parent="LanguageSelector/group2"]
+layout_mode = 0
+offset_left = 393.0
+offset_top = 360.0
+offset_right = 514.0
+offset_bottom = 435.0
+theme_override_font_sizes/font_size = 35
+text = "English"
+
+[node name="ChineseBox" type="HBoxContainer" parent="LanguageSelector/group2"]
+visible = false
+layout_mode = 0
+offset_left = 1064.0
+offset_top = 305.0
+offset_right = 1417.0
+offset_bottom = 380.0
+
+[node name="Mandarin" type="Button" parent="LanguageSelector/group2/ChineseBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Mandarin"
+
+[node name="汉字 (Hanzi)" type="Button" parent="LanguageSelector/group2/ChineseBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "汉字(Hanzi)"
+
+[node name="カタカナKatagana" type="Button" parent="LanguageSelector/group2/ChineseBox/汉字 (Hanzi)"]
+layout_mode = 0
+theme_override_font_sizes/font_size = 35
+text = "カタカナKatagana"
+
+[node name="カタカナKatagana" type="Button" parent="LanguageSelector/group2/ChineseBox/汉字 (Hanzi)/カタカナKatagana"]
+layout_mode = 0
+theme_override_font_sizes/font_size = 35
+text = "カタカナKatagana"
+
+[node name="Chinese" type="Button" parent="LanguageSelector/group2"]
+layout_mode = 0
+offset_left = 860.0
+offset_top = 186.0
+offset_right = 993.0
+offset_bottom = 263.0
+theme_override_font_sizes/font_size = 35
+text = "Chinese"
+
+[node name="JapBox" type="HBoxContainer" parent="LanguageSelector/group2"]
+visible = false
+layout_mode = 0
+offset_left = 1021.0
+offset_top = 379.0
+offset_right = 1938.0
+offset_bottom = 454.0
+
+[node name="Japanese" type="Button" parent="LanguageSelector/group2/JapBox"]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "Japanese"
+
+[node name="Hiragana" type="Button" parent="LanguageSelector/group2/JapBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Hiragana"
+
+[node name="カタカナKatagana" type="Button" parent="LanguageSelector/group2/JapBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "カタカナKatagana"
+
+[node name="漢字Kanji" type="Button" parent="LanguageSelector/group2/JapBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "カタカナKatagana"
+
+[node name="Japanese" type="Button" parent="LanguageSelector/group2"]
+layout_mode = 0
+offset_left = 1189.0
+offset_top = 408.0
+offset_right = 1340.0
+offset_bottom = 483.0
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "Japanese"
+
+[node name="KoreanBox" type="HBoxContainer" parent="LanguageSelector/group2"]
+visible = false
+layout_mode = 0
+offset_left = 1372.0
+offset_top = 242.0
+offset_right = 1665.0
+offset_bottom = 340.0
+
+[node name="Korean" type="Button" parent="LanguageSelector/group2/KoreanBox"]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "Korean"
+
+[node name="K symbols" type="Button" parent="LanguageSelector/group2/KoreanBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "K symbols"
+
+[node name="Korean" type="Button" parent="LanguageSelector/group2"]
+layout_mode = 0
+offset_left = 1124.0
+offset_top = 234.0
+offset_right = 1244.0
+offset_bottom = 309.0
+theme_override_font_sizes/font_size = 35
+text = "Korean"
+
+[node name="Portuguese" type="Button" parent="LanguageSelector/group2"]
+layout_mode = 0
+offset_left = 451.0
+offset_top = 489.0
+offset_right = 645.0
+offset_bottom = 564.0
+theme_override_font_sizes/font_size = 35
+text = "Portuguese"
+
+[node name="Spanish" type="Button" parent="LanguageSelector/group2"]
+layout_mode = 0
+offset_left = 564.0
+offset_top = 633.0
+offset_right = 696.0
+offset_bottom = 708.0
+theme_override_font_sizes/font_size = 35
+text = "Spanish"
+
+[node name="group1" type="Control" parent="LanguageSelector"]
+anchors_preset = 0
+offset_left = 105.0
+offset_top = 2.0
+offset_right = 1894.0
+offset_bottom = 1095.0
+
+[node name="Arabic" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 921.0
+offset_top = 424.0
+offset_right = 1080.0
+offset_bottom = 499.0
+theme_override_font_sizes/font_size = 35
+text = "Arabic"
+
+[node name="ArabicBox" type="HBoxContainer" parent="LanguageSelector/group1"]
+visible = false
+layout_mode = 0
+offset_right = 354.0
+offset_bottom = 75.0
+
+[node name="Arabic" type="Button" parent="LanguageSelector/group1/ArabicBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Arabic"
+
+[node name="Transiliterations" type="Button" parent="LanguageSelector/group1/ArabicBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Transliteration"
+
+[node name="Afrikaans" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 846.0
+offset_top = 566.0
+offset_right = 1005.0
+offset_bottom = 641.0
+theme_override_font_sizes/font_size = 35
+text = "Afrikaans"
+
+[node name="French" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 643.0
+offset_top = 444.0
+offset_right = 802.0
+offset_bottom = 519.0
+theme_override_font_sizes/font_size = 35
+text = "French"
+
+[node name="German" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 743.0
+offset_top = 327.0
+offset_right = 902.0
+offset_bottom = 402.0
+theme_override_font_sizes/font_size = 35
+text = "German"
+
+[node name="Hindi" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 1046.0
+offset_top = 302.0
+offset_right = 1205.0
+offset_bottom = 377.0
+theme_override_font_sizes/font_size = 35
+text = "Hindi"
+
+[node name="Italian" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 364.0
+offset_right = 670.0
+offset_bottom = 439.0
+theme_override_font_sizes/font_size = 35
+text = "Italian"
+
+[node name="ZuluBox" type="HBoxContainer" parent="LanguageSelector/group1"]
+visible = false
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 75.0
+
+[node name="Xhosa" type="Button" parent="LanguageSelector/group1/ZuluBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Xhosa"
+
+[node name="Zulu" type="Button" parent="LanguageSelector/group1/ZuluBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Zulu"
+
+[node name="Zulu" type="Button" parent="LanguageSelector/group1"]
+layout_mode = 0
+offset_left = 815.0
+offset_top = 701.0
+offset_right = 974.0
+offset_bottom = 776.0
+theme_override_font_sizes/font_size = 35
+text = "Zulu"
+
+[node name="InputProcessor" type="Node2D" parent="."]
+script = ExtResource("2_h81iu")
+
+[node name="Interval" type="Timer" parent="InputProcessor"]
+wait_time = 0.1
+
+[node name="Limit" type="Timer" parent="InputProcessor"]
+wait_time = 2.0
+
+[node name="Line2D" type="Line2D" parent="InputProcessor"]
+
+[node name="Right2" type="Sprite2D" parent="InputProcessor"]
+position = Vector2(1566, 964.99994)
+rotation = 3.1415927
+scale = Vector2(-0.8310049, -0.8703381)
+texture = ExtResource("3_tfdw4")
+
+[node name="Right" type="Sprite2D" parent="InputProcessor"]
+position = Vector2(1550, 956)
+rotation = -3.1415925
+scale = Vector2(-1.0231088, -0.8163519)
+texture = ExtResource("4_mt8uq")
+
+[node name="Left" type="Sprite2D" parent="InputProcessor"]
+position = Vector2(296, 935.00006)
+rotation = 3.1415927
+scale = Vector2(0.9861633, -0.8453055)
+texture = ExtResource("4_mt8uq")
+
+[node name="Left2" type="Sprite2D" parent="InputProcessor"]
+position = Vector2(292, 939.99994)
+scale = Vector2(-0.872975, 0.7959859)
+texture = ExtResource("3_tfdw4")
+
+[node name="Sword" type="Sprite2D" parent="InputProcessor"]
+position = Vector2(1673.9999, 805.99994)
+rotation = 3.8485556
+scale = Vector2(1.3045639, 1.1407317)
+texture = ExtResource("5_ox26d")
+
+[node name="SwordTrail" type="GPUParticles2D" parent="InputProcessor"]
+emitting = false
+amount = 10
+lifetime = 0.4
+process_material = SubResource("ParticleProcessMaterial_lgbm4")
+
+[node name="Ball" type="Sprite2D" parent="InputProcessor"]
+position = Vector2(328, 931.00006)
+scale = Vector2(0.8025, 0.735)
+texture = ExtResource("6_feg0y")
+
+[connection signal="pressed" from="Control/Home" to="LanguageSelector" method="_on_home_pressed"]
+[connection signal="timeout" from="InputProcessor/Interval" to="InputProcessor" method="_on_Interval_timeout"]
+[connection signal="timeout" from="InputProcessor/Limit" to="InputProcessor" method="_on_Limit_timeout"]

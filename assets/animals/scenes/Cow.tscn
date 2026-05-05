@@ -1,0 +1,85 @@
+[gd_scene load_steps=7 format=3 uid="uid://w3gp68miurhl"]
+
+[ext_resource type="Texture2D" uid="uid://b5w7c56myy0x" path="res://assets/images/cow.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://fyixgm7qc6tw" path="res://assets/animals/scenes/cow simple all.glb" id="2_ph250"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h228r"]
+load_path = "res://.godot/imported/cow.png-0cd569786130666ee6cf2365f1df2629.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ph250"]
+load_path = "res://.godot/imported/cow.png-0cd569786130666ee6cf2365f1df2629.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 156.3106
+
+[node name="Cow" type="RigidBody2D"]
+z_index = 2
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-6.0000033, 5.0000143)
+scale = Vector2(0.55999994, 0.42237765)
+texture = SubResource("CompressedTexture2D_h228r")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(-4.000007, 7.999998)
+scale = Vector2(0.52521735, 0.40839157)
+texture = SubResource("CompressedTexture2D_ph250")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+render_target_update_mode = 4
+
+[node name="Node3D" type="Node3D" parent="SubViewport"]
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport/Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3851167, 1.0681117)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewport/Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7163547, 0)
+
+[node name="Animal" type="Node3D" parent="SubViewport/Node3D"]
+transform = Transform3D(0.4148722, 0, 0, 0, 0.33442274, 0, 0, 0, 0.27913797, 0, 0, 0)
+
+[node name="cow simple all" parent="SubViewport/Node3D/Animal" instance=ExtResource("2_ph250")]
+transform = Transform3D(0.07393817, 0, -1.164779, 0, 1.6032941, 0, 1.5365072, 0, 0.05605028, 0.25123733, 0, 0)
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-9, 7)
+scale = Vector2(0.678082, 0.643229)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 140.655, 209.85)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(71, 6.5)
+scale = Vector2(0.607843, 0.584541)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(148.857, 0, 102.527, 207.967)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -50.0
+offset_top = -24.0
+offset_right = 169.0
+offset_bottom = 108.0

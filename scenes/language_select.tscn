@@ -1,0 +1,100 @@
+[gd_scene load_steps=9 format=3 uid="uid://h2i335gmxw4"]
+
+[ext_resource type="Texture2D" uid="uid://b156nxn5ar522" path="res://assets/bg (3).png" id="1_msort"]
+[ext_resource type="Script" uid="uid://bd0cpjw0a0cfq" path="res://scenes/flag.gd" id="2_2ggjv"]
+[ext_resource type="Shader" uid="uid://bxxgx5f1tuxva" path="res://scenes/language_select.gdshader" id="2_r3jeu"]
+[ext_resource type="Script" uid="uid://d2hf2yfvfgh35" path="res://scripts/inputproc.gd" id="4_2ggjv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r3jeu"]
+shader = ExtResource("2_r3jeu")
+shader_parameter/amplitude_pixels = 8.0
+shader_parameter/secondary_amplitude = 3.0
+shader_parameter/vertical_amplitude = 4.0
+shader_parameter/speed = 2.5
+shader_parameter/secondary_speed = 4.5
+shader_parameter/frequency = 8.0
+shader_parameter/secondary_frequency = 25.0
+shader_parameter/vertical_frequency = 6.0
+shader_parameter/phase = 0.0
+shader_parameter/anchor_power = 2.2
+shader_parameter/wind_strength = 1.0
+shader_parameter/gravity_effect = 0.1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r3jeu"]
+size = Vector2(656.826, 337.535)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2ggjv"]
+shader = ExtResource("2_r3jeu")
+shader_parameter/amplitude_pixels = 6.0
+shader_parameter/secondary_amplitude = 3.0
+shader_parameter/vertical_amplitude = 4.0
+shader_parameter/speed = 2.0
+shader_parameter/secondary_speed = 4.5
+shader_parameter/frequency = 12.0
+shader_parameter/secondary_frequency = 25.0
+shader_parameter/vertical_frequency = 6.0
+shader_parameter/phase = 0.0
+shader_parameter/anchor_power = 1.6
+shader_parameter/wind_strength = 1.0
+shader_parameter/gravity_effect = 0.1
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_id41q"]
+load_path = "res://.godot/imported/english.jpg-18d2569f157fd81a17189272ea31078b.ctex"
+
+[node name="LanguageSelect" type="Node2D"]
+
+[node name="Background2" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(3.1714, -1.33485)
+scale = Vector2(1.0046, 1.00772)
+texture = ExtResource("1_msort")
+centered = false
+metadata/movie_file = "movie1.avi"
+
+[node name="LanguageSelector" type="Control" parent="."]
+material = SubResource("ShaderMaterial_r3jeu")
+layout_mode = 3
+anchors_preset = 0
+offset_left = 670.0
+offset_top = 393.0
+offset_right = 1347.0
+offset_bottom = 437.0
+script = ExtResource("2_2ggjv")
+
+[node name="FlagArea" type="Area2D" parent="LanguageSelector"]
+position = Vector2(334, 172)
+scale = Vector2(0.767327, 0.767327)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LanguageSelector/FlagArea"]
+position = Vector2(6.51587, 3.25806)
+shape = SubResource("RectangleShape2D_r3jeu")
+
+[node name="FlagSprite" type="Sprite2D" parent="LanguageSelector/FlagArea"]
+material = SubResource("ShaderMaterial_2ggjv")
+texture = SubResource("CompressedTexture2D_id41q")
+
+[node name="Label" type="Label" parent="LanguageSelector"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 299.0
+offset_right = 569.0
+offset_bottom = 377.0
+
+[node name="Button" type="Button" parent="LanguageSelector"]
+layout_mode = 0
+offset_left = 740.0
+offset_top = 90.0
+offset_right = 803.0
+offset_bottom = 238.0
+
+[node name="Button2" type="Button" parent="LanguageSelector"]
+layout_mode = 0
+offset_left = -98.0
+offset_top = 88.0
+offset_right = -31.0
+offset_bottom = 239.0
+
+[node name="LineInput" type="Node2D" parent="."]
+script = ExtResource("4_2ggjv")
+
+[node name="Line2D" type="Line2D" parent="LineInput"]

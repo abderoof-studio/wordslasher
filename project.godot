@@ -1,0 +1,63 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="WordSlasher2"
+run/main_scene="uid://bneae5gwa7o7j"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/image="uid://c5lqhxuk5m3f0"
+config/icon="uid://057vn8ntn6ln"
+
+[autoload]
+
+GameConfig="*res://scripts/GameConfig.gd"
+PreLoad="*res://scripts/PreLoad.gd"
+ButtonTheme="*res://scripts/ButtonTheme.tres"
+Helpers="*res://scripts/systems/helpers.gd"
+Ui="*res://scripts/systems/ui.gd"
+Damage="*res://scripts/systems/damage.gd"
+PhonemeLibraryAutoload="*res://scenes/PhonemeLibrary.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/handheld/orientation=4
+
+[editor]
+
+movie_writer/movie_file="C:/Users/Abderoof/Documents/wordslasher/1.avi"
+
+[editor_plugins]
+
+enabled=PackedStringArray()
+
+[filesystem]
+
+import/image=""
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://Localize.en.translation", "res://Localize.es.translation", "res://Localize.fr.translation", "res://Localize.ja.translation", "res://ara.po")
+locale/include_text_server_data=true
+locale/fallback="ja_JP"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

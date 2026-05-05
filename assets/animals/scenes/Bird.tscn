@@ -1,0 +1,87 @@
+[gd_scene load_steps=7 format=3 uid="uid://05j35364fgnv"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://dbx2kti21rw0u" path="res://assets/animals/scenes/bird_orange (1).glb" id="2_eib2d"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_0ggri"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 151.64761
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lmw7u"]
+load_path = "res://.godot/imported/bluebird.png-eab9282027dc3bf6c7725c3e17de6329.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yegrg"]
+load_path = "res://.godot/imported/bluebird.png-eab9282027dc3bf6c7725c3e17de6329.ctex"
+
+[node name="Bird" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(4.5000086, -1.999999)
+scale = Vector2(0.67773426, 0.55859375)
+texture = SubResource("ViewportTexture_0ggri")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(3.5000005, -0.9999995)
+scale = Vector2(0.6074218, 0.48437497)
+texture = SubResource("ViewportTexture_0ggri")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+render_target_update_mode = 4
+
+[node name="Node3D" type="Node3D" parent="SubViewport"]
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport/Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.026612222, 0.17709571, 0.37032056)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewport/Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21767426, -0.81100357)
+
+[node name="Animal" type="Node3D" parent="SubViewport/Node3D"]
+
+[node name="Sketchfab_Scene" parent="SubViewport/Node3D/Animal" instance=ExtResource("2_eib2d")]
+transform = Transform3D(0.0010122668, -0.0059905727, -0.21554698, 2.5057978e-05, 0.24200624, -0.0053356127, 0.14467637, 5.6493266e-10, 0.0015090955, -0.007562995, 0.012078106, -0.0063777566)
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+visible = false
+position = Vector2(-20, -10.5328)
+scale = Vector2(0.395833, 0.365805)
+texture = SubResource("CompressedTexture2D_lmw7u")
+region_enabled = true
+region_rect = Rect2(1.26559, 5.84145, 96.4634, 156.083)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+visible = false
+position = Vector2(28, -6)
+scale = Vector2(0.505051, 0.404145)
+texture = SubResource("CompressedTexture2D_yegrg")
+region_enabled = true
+region_rect = Rect2(98.97, -0.319973, 99.22, 193.6)
+
+[node name="word" type="Node2D" parent="."]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="word"]
+offset_left = -69.0
+offset_top = -56.0
+offset_right = 221.0
+offset_bottom = 110.0
+theme_override_font_sizes/normal_font_size = 69

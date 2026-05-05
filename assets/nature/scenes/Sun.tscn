@@ -1,0 +1,53 @@
+[gd_scene load_steps=6 format=3 uid="uid://cjpw7t8ogvncv"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vwh7n"]
+load_path = "res://.godot/imported/sun.PNG-a9d397e46279b7c7c41afdae50e5ada6.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.6679
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qsfi4"]
+load_path = "res://.godot/imported/Rabbit.png-ed41da8054661abcaf9776e33f3f0d41.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jrb5g"]
+load_path = "res://.godot/imported/Rabbit.png-ed41da8054661abcaf9776e33f3f0d41.ctex"
+
+[node name="Sun" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.0
+script = ExtResource("1")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(22.000002, -8.500003)
+scale = Vector2(0.6219512, 0.7048192)
+texture = SubResource("CompressedTexture2D_vwh7n")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(19, -4)
+rotation = -6.28319
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-5, -4)
+scale = Vector2(0.540284, 0.659498)
+texture = SubResource("CompressedTexture2D_qsfi4")
+region_enabled = true
+region_rect = Rect2(3.66661, 11.6325, 95.8636, 184.414)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(49.4158, -4.5)
+scale = Vector2(0.561529, 0.678392)
+texture = SubResource("CompressedTexture2D_jrb5g")
+region_enabled = true
+region_rect = Rect2(100.643, 1.5153, 84.6296, 199.217)

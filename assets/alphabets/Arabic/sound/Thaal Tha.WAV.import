@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dsws7folq3mfs"
+path="res://.godot/imported/Thaal Tha.WAV-9ec883705d6527afd3de1652c3bbb199.sample"
+
+[deps]
+
+source_file="res://assets/alphabets/Arabic/sound/Thaal Tha.WAV"
+dest_files=["res://.godot/imported/Thaal Tha.WAV-9ec883705d6527afd3de1652c3bbb199.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

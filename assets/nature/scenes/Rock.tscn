@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://kkaghvdwhvcf"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://edln2awc7cim" path="res://assets/images/sheep.png" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_uehai"]
+load_path = "res://.godot/imported/rocks.PNG-886b55438331086cc6bda4da082d4b61.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.6679
+
+[node name="Rock" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.0
+script = ExtResource("1")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(18.5953, -0.500001)
+scale = Vector2(0.554047, 0.645)
+texture = SubResource("CompressedTexture2D_uehai")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(19, -4)
+rotation = -6.28319
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-5, 5)
+scale = Vector2(0.621219, 0.651282)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(15.0417, 12.8061, 95.8681, 195.731)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 14.0
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(64, -4)
+scale = Vector2(0.518519, 0.637931)
+texture = ExtResource("2")
+region_enabled = true
+region_rect = Rect2(110.91, -7.16643, 135.813, 203.72)

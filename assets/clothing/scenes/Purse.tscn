@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://b3t1b3vudo1oo"]
+
+[ext_resource type="Texture2D" uid="uid://b5w7c56myy0x" path="res://assets/images/cow.png" id="1"]
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vsgrw"]
+load_path = "res://.godot/imported/Purse.PNG-d57d1277260f73970d017faced85c425.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[node name="Purse" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("2")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(4.4999957, 3.999998)
+scale = Vector2(0.89772725, 0.8196721)
+texture = SubResource("CompressedTexture2D_vsgrw")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-9, 7)
+scale = Vector2(0.678082, 0.643229)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 140.655, 209.85)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+visible = false
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(71, 6.5)
+scale = Vector2(0.607843, 0.584541)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(148.857, 0, 102.527, 207.967)

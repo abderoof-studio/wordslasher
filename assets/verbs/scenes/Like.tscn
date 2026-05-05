@@ -1,0 +1,50 @@
+[gd_scene load_steps=6 format=3 uid="uid://b8epn1mkomxlb"]
+
+[ext_resource type="Script" uid="uid://bwmffrcdri5p4" path="res://scripts/fruit.gd" id="1_a852a"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_70uro"]
+load_path = "res://.godot/imported/Yellow octopus 200.png-893dcf46cadaa00ac58026da25d77849.ctex"
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 71.5354
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vc2sx"]
+load_path = "res://.godot/imported/Yellow octopus 200.png-893dcf46cadaa00ac58026da25d77849.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a2rsy"]
+load_path = "res://.godot/imported/Yellow octopus 200.png-893dcf46cadaa00ac58026da25d77849.ctex"
+
+[node name="Yellow" type="RigidBody2D"]
+z_index = 1
+gravity_scale = 7.8
+script = ExtResource("1_a852a")
+
+[node name="Sprite0" type="Sprite2D" parent="."]
+position = Vector2(6, 3.5)
+scale = Vector2(0.58, 0.635)
+texture = SubResource("CompressedTexture2D_70uro")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(2, 3)
+shape = SubResource("1")
+one_way_collision = true
+
+[node name="Body1" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite1" type="Sprite2D" parent="Body1"]
+position = Vector2(-34, 9)
+scale = Vector2(0.773297, 0.665272)
+texture = SubResource("CompressedTexture2D_vc2sx")
+region_enabled = true
+region_rect = Rect2(-1, -9.77916, 85.5782, 239.603)
+
+[node name="Body2" type="RigidBody2D" parent="."]
+gravity_scale = 16.7
+
+[node name="Sprite2" type="Sprite2D" parent="Body2"]
+position = Vector2(37, 2)
+scale = Vector2(0.615693, 0.663317)
+texture = SubResource("CompressedTexture2D_a2rsy")
+region_enabled = true
+region_rect = Rect2(94, -5.6771, 105, 199.791)
